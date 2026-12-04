@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generatedAt": "2026-12-03T10:19:42.293Z",
+    "generatedAt": "2026-12-04T22:15:08.626Z",
     "petCount": 727,
     "petsWithRanking": 672,
-    "totalRankingRows": 1929,
+    "totalRankingRows": 1930,
     "combatPowerFormula": "atk + def + agi + (hp / 4)"
   },
   "pets": [
@@ -343,7 +343,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "Azazel",
+          "nickname": "준펴억",
           "level": 142,
           "atk": 309,
           "def": 196,
@@ -427,7 +427,7 @@
     {
       "petName": "검호",
       "sub": "'",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=528&sst=wr_hit&sod=asc&sop=and&page=36",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=528&sst=wr_hit&sod=asc&sop=and&page=37",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_EiSfsaL1_7322c6ea116b42c9575321bc770dd68bfea0687a.gif",
       "rankings": [
         {
@@ -468,7 +468,7 @@
     {
       "petName": "검호(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=530&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=530&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_ECL6jsBV_7e4ca342d579093c480b3d29f2af0928a984bbaa.gif",
       "rankings": [
         {
@@ -621,7 +621,7 @@
     {
       "petName": "격수",
       "sub": "빕 상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=677&sst=wr_hit&sod=asc&sop=and&page=21",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=677&sst=wr_hit&sod=asc&sop=and&page=20",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/28c04404e54ef700809d88641005f3b9_pE45gA2Z_cf2f2effb8d3e057ba3d6afdeacebd2b21748b79.gif",
       "rankings": [
         {
@@ -826,7 +826,7 @@
     {
       "petName": "고르",
       "sub": "페트변종",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=960&sst=wr_hit&sod=asc&sop=and&page=2",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=960&sst=wr_hit&sod=asc&sop=and&page=3",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/ef3d6d3bee0510b35b0fd942d0a46bff_ZvMU6TLP_dc6f23bea3e059398180aef08e792dc7f31452db.webp",
       "rankings": [
         {
@@ -867,7 +867,7 @@
     {
       "petName": "고르가르",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=501&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=501&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8d09fbf3f064bc2c9d50668078c22537_pE8VReJs_270c0f80de2efeb7d1834b04521ffa85bb8b2af7.gif",
       "rankings": [
         {
@@ -1047,24 +1047,24 @@
         },
         {
           "rank": 2,
-          "nickname": "맘모스",
+          "nickname": "로제",
+          "level": 150,
+          "atk": 335,
+          "def": 202,
+          "agi": 261,
+          "hp": 1492,
+          "combatPower": 1171,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
+          "nickname": "Baal",
           "level": 150,
           "atk": 336,
           "def": 203,
           "agi": 258,
           "hp": 1495,
           "combatPower": 1170.75,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "알밤",
-          "level": 150,
-          "atk": 335,
-          "def": 203,
-          "agi": 258,
-          "hp": 1493,
-          "combatPower": 1169.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -1141,12 +1141,12 @@
         {
           "rank": 3,
           "nickname": "Colra",
-          "level": 136,
-          "atk": 278,
-          "def": 213,
-          "agi": 145,
-          "hp": 1493,
-          "combatPower": 1009.25,
+          "level": 137,
+          "atk": 281,
+          "def": 215,
+          "agi": 146,
+          "hp": 1504,
+          "combatPower": 1018,
           "combatPowerType": "calculated"
         }
       ]
@@ -1175,12 +1175,12 @@
     {
       "petName": "골드골로스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=765&sst=wr_hit&sod=asc&sop=and&page=15",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=765&sst=wr_hit&sod=asc&sop=and&page=16",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/af124408d977f9fbd4f314f79b1c9e31_jDMtVwoe_e6533b48c7794e9b1c43b0b61b4f6ab6062a3356.gif",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "빡구",
+          "nickname": "골롯스",
           "level": 150,
           "atk": 365,
           "def": 227,
@@ -1380,7 +1380,7 @@
     {
       "petName": "골드테라곤(환)",
       "sub": "페트환",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=600&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=600&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/08688fded9b5b54359a974ed202443b0_vGX7aHE1_c67982327b2d9b3764cc800c88edc797f91a1638.gif",
       "rankings": [
         {
@@ -1421,7 +1421,7 @@
     {
       "petName": "골로스",
       "sub": "보상페트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=531&sst=wr_hit&sod=asc&sop=and&page=36",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=531&sst=wr_hit&sod=asc&sop=and&page=37",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/3f11fd55b38e184ce2a92c7e7976591b_cdvSsqRG_3ba43a2daad63e3f64c84ed5b51b7393cd4fcdff.webp",
       "rankings": [
         {
@@ -1467,7 +1467,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "큐베",
+          "nickname": "핑크",
           "level": 150,
           "atk": 360,
           "def": 252,
@@ -1544,12 +1544,12 @@
     {
       "petName": "구루마루",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=485&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=485&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e4ff4db00ab7a0f7918627d29ce8be3c_arzX391E_42f33df7ccd69ff2675c5a63a26f14727631c195.gif",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "하야시",
+          "nickname": "똥",
           "level": 150,
           "atk": 350,
           "def": 185,
@@ -1590,7 +1590,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "프로틴괴물",
+          "nickname": "육육이",
           "level": 150,
           "atk": 361,
           "def": 196,
@@ -1626,7 +1626,7 @@
     {
       "petName": "그란푸스",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=709&sst=wr_hit&sod=asc&sop=and&page=17",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=709&sst=wr_hit&sod=asc&sop=and&page=18",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/404120487e6da3a9821cdc27fc962344_hBo8uIcG_27122a32a3e131a76a094c9ea1e660938e1aa730.gif",
       "rankings": [
         {
@@ -1667,7 +1667,7 @@
     {
       "petName": "그램고르",
       "sub": "얼음성 포인트 상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=345&sst=wr_hit&sod=asc&sop=and&page=34",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=345&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/7894501b5555a502c2872797b07a56bf_OkK2xzin_afec34ace5d5b536cc28b4984a608dbab5a0b231.gif",
       "rankings": [
         {
@@ -1749,7 +1749,7 @@
     {
       "petName": "그루(변종)",
       "sub": "진화의 열매(그루)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=467&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=467&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e50384d25907f8de06b1e36fe5621927_CnZmEHfp_0f4117b7b293700b45c9a02a70fd488b617bfaae.gif",
       "rankings": [
         {
@@ -1795,7 +1795,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "김지니",
+          "nickname": "나디아",
           "level": 140,
           "atk": 308,
           "def": 172,
@@ -1807,12 +1807,12 @@
         {
           "rank": 2,
           "nickname": "금명보",
-          "level": 128,
-          "atk": 281,
-          "def": 157,
-          "agi": 246,
-          "hp": 1324,
-          "combatPower": 1015,
+          "level": 129,
+          "atk": 284,
+          "def": 158,
+          "agi": 248,
+          "hp": 1334,
+          "combatPower": 1023.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -1861,7 +1861,7 @@
     {
       "petName": "그리프스",
       "sub": "고오다진",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=577&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=577&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/6fc01c0b41839f4d081a256d374cbd0c_UqAWOwL2_db7f03eaf190bb13b14aff6f81dd214bfaaecc23.gif",
       "rankings": [
         {
@@ -1971,12 +1971,12 @@
         {
           "rank": 3,
           "nickname": "퓨듄",
-          "level": 139,
-          "atk": 288,
-          "def": 314,
+          "level": 140,
+          "atk": 290,
+          "def": 316,
           "agi": 66,
-          "hp": 1484,
-          "combatPower": 1039,
+          "hp": 1495,
+          "combatPower": 1045.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -2148,7 +2148,7 @@
     {
       "petName": "금호(각)",
       "sub": "페트 각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=786&sst=wr_hit&sod=asc&sop=and&page=17",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=786&sst=wr_hit&sod=asc&sop=and&page=18",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/74b49a09391977f64898750b02d9c633_ZB9CFcN1_08c17df746162439aad871b40ed77682b5770a07.webp",
       "rankings": [
         {
@@ -2272,7 +2272,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "석천게이♡",
+          "nickname": "씹게이",
           "level": 150,
           "atk": 381,
           "def": 314,
@@ -2294,7 +2294,7 @@
         },
         {
           "rank": 3,
-          "nickname": "풍백",
+          "nickname": "Poseidon",
           "level": 150,
           "atk": 381,
           "def": 315,
@@ -2342,7 +2342,7 @@
         },
         {
           "rank": 3,
-          "nickname": "여우",
+          "nickname": "Rhea",
           "level": 150,
           "atk": 381,
           "def": 327,
@@ -2488,7 +2488,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "Rhea",
+          "nickname": "여우",
           "level": 150,
           "atk": 375,
           "def": 176,
@@ -2499,7 +2499,7 @@
         },
         {
           "rank": 2,
-          "nickname": "김갑룡",
+          "nickname": "대장곰",
           "level": 150,
           "atk": 376,
           "def": 175,
@@ -2704,7 +2704,7 @@
         },
         {
           "rank": 2,
-          "nickname": "인조",
+          "nickname": "영조",
           "level": 150,
           "atk": 376,
           "def": 252,
@@ -2852,7 +2852,7 @@
     {
       "petName": "기비노",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=243&sst=wr_hit&sod=asc&sop=and&page=43",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=243&sst=wr_hit&sod=asc&sop=and&page=42",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2bdd85106927491dd9ddf22f3d62a2a3_wPdJm6Lq_144844ce2eaf6b552a0354ca2c8a0b704009ddf3.gif",
       "rankings": [
         {
@@ -3186,7 +3186,7 @@
     },
     {
       "petName": "나틸로스",
-      "sub": "필드포획",
+      "sub": "획득불가",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=962&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/20b26295bc47855cae96d050f4024718_cnp1XHhm_1be9d77a0334df1a8d30bac782ce4dbab2707cfb.webp",
       "rankings": []
@@ -3235,14 +3235,14 @@
     {
       "petName": "노가(각)",
       "sub": "노르곤 각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=772&sst=wr_hit&sod=asc&sop=and&page=13",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=772&sst=wr_hit&sod=asc&sop=and&page=14",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a73ac1e8b1d3a49dfc44c5c95fd4823a_zGav9BI2_4f1ea0bc17c09646c267a236904c263298428166.webp",
       "rankings": []
     },
     {
       "petName": "노라돈",
       "sub": "고르돈 포획처(희귀)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=629&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=629&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/db359daa7efe7325486bd61065078928_1A3bYv4n_4b07e6163be624e33b105a8910295bd4fe3bc69f.gif",
       "rankings": [
         {
@@ -3324,7 +3324,7 @@
     {
       "petName": "노르",
       "sub": "페트진화(변종)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=475&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=475&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d32ee886232a7988cefeac50e0c65e1b_Nkj0DsVt_9ece8878f29dc294c03d819add4a23c0fd7176e3.webp",
       "rankings": [
         {
@@ -3365,7 +3365,7 @@
     {
       "petName": "노르가르",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=474&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=474&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2757dae4c721d54ab931ae77e279ae7d_HGEyAbOg_43fb7445e7de71af353a7983d33deee0f7361bde.gif",
       "rankings": [
         {
@@ -3693,7 +3693,7 @@
     {
       "petName": "뇌호(변종)",
       "sub": "변종",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=804&sst=wr_hit&sod=asc&sop=and&page=14",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=804&sst=wr_hit&sod=asc&sop=and&page=15",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/539c138df2fc3e734a9a5c785f114086_GO1yJezU_1863b8693345aa46fba7809533c4ff844c80ca53.webp",
       "rankings": [
         {
@@ -3917,7 +3917,7 @@
     {
       "petName": "다이노스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=591&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=591&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/aaf2f168a116f36b89970f01c25789d9_bPMTnx3H_465cf126f565420ddba2761ab657f2d5966ba725.gif",
       "rankings": [
         {
@@ -4100,25 +4100,6 @@
     {
       "petName": "다크바로스",
       "sub": "공지",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=987&sst=wr_hit&sod=asc&sop=and&page=1",
-      "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_C3RYgJdz_3d57fe6b031058bcc27afa327a6b3dabb14929b8.webp",
-      "rankings": [
-        {
-          "rank": 1,
-          "nickname": "티라노사우르스",
-          "level": 142,
-          "atk": 360,
-          "def": 217,
-          "agi": 190,
-          "hp": 1454,
-          "combatPower": 1130.5,
-          "combatPowerType": "calculated"
-        }
-      ]
-    },
-    {
-      "petName": "다크바로스(환)",
-      "sub": "페트환생",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=988&sst=wr_hit&sod=asc&sop=and&page=1",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_E05RGgqv_96764663cb122f5ad9c0ddbc1e28c54042e8667f.webp",
       "rankings": [
@@ -4153,6 +4134,25 @@
           "agi": 180,
           "hp": 1423,
           "combatPower": 1092.75,
+          "combatPowerType": "calculated"
+        }
+      ]
+    },
+    {
+      "petName": "다크바로스(환)",
+      "sub": "페트환생",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=987&sst=wr_hit&sod=asc&sop=and&page=1",
+      "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_C3RYgJdz_3d57fe6b031058bcc27afa327a6b3dabb14929b8.webp",
+      "rankings": [
+        {
+          "rank": 1,
+          "nickname": "티라노사우르스",
+          "level": 145,
+          "atk": 367,
+          "def": 221,
+          "agi": 194,
+          "hp": 1484,
+          "combatPower": 1153,
           "combatPowerType": "calculated"
         }
       ]
@@ -4242,7 +4242,7 @@
     {
       "petName": "델푸스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=596&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=596&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/712f65393ea5049d64b68646db7e2bc9_XYruyeG0_3cae2ebaf5df908ec009f864218d0c6b8dbf102e.gif",
       "rankings": [
         {
@@ -4406,7 +4406,7 @@
     {
       "petName": "도르도르(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=566&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=566&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d722e8a54c9f806a4d84eb813231a043_gCf02ksP_9b3d3949ccd5e51207030b130355362e734a343a.gif",
       "rankings": [
         {
@@ -4463,7 +4463,7 @@
         },
         {
           "rank": 2,
-          "nickname": "둥절",
+          "nickname": "파오리",
           "level": 150,
           "atk": 335,
           "def": 206,
@@ -4780,7 +4780,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "날강도",
+          "nickname": "사기꾼",
           "level": 142,
           "atk": 275,
           "def": 187,
@@ -4873,7 +4873,7 @@
         },
         {
           "rank": 2,
-          "nickname": "Death",
+          "nickname": "무극",
           "level": 150,
           "atk": 333,
           "def": 181,
@@ -4939,7 +4939,7 @@
     {
       "petName": "라고고(환)",
       "sub": "라고고 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=646&sst=wr_hit&sod=asc&sop=and&page=22",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=646&sst=wr_hit&sod=asc&sop=and&page=23",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fed82543e430f0dfbf5c485f4c17a0ba_Em8I23ho_f670a6670611292f1fa2e7c2225a0b0795990544.webp",
       "rankings": [
         {
@@ -5062,7 +5062,7 @@
     {
       "petName": "라비",
       "sub": "한가위 이벤트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=930&sst=wr_hit&sod=asc&sop=and&page=5",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=930&sst=wr_hit&sod=asc&sop=and&page=6",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/0f61b6ffeb59d44ae526ddeea780de2b_EiSneC96_10829787a2d360fac57aa16c5eecc04dc7a70138.webp",
       "rankings": [
         {
@@ -5150,12 +5150,12 @@
         {
           "rank": 2,
           "nickname": "저격수",
-          "level": 148,
-          "atk": 359,
-          "def": 155,
-          "agi": 279,
-          "hp": 1536,
-          "combatPower": 1177,
+          "level": 149,
+          "atk": 361,
+          "def": 156,
+          "agi": 281,
+          "hp": 1545,
+          "combatPower": 1184.25,
           "combatPowerType": "calculated"
         },
         {
@@ -5407,7 +5407,7 @@
       ]
     },
     {
-      "petName": "레드 드래곤",
+      "petName": "레드드래곤",
       "sub": "후원보상",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=552&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/36c847b04686fdc00f37f336e06be6e9_wnyhDmMj_e5fd7d3e4735240ce622b2059e87fd57b14765b5.gif",
@@ -5532,7 +5532,7 @@
     {
       "petName": "레오딘",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=544&sst=wr_hit&sod=asc&sop=and&page=34",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=544&sst=wr_hit&sod=asc&sop=and&page=35",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fe1d364af1dc77ed594c1e25f2858cc6_hR1g7ixF_cae2a88887c8c6f5006fde1e1a1d1ca66c144717.webp",
       "rankings": []
     },
@@ -5555,6 +5555,17 @@
         },
         {
           "rank": 2,
+          "nickname": "프로틴괴물",
+          "level": 136,
+          "atk": 335,
+          "def": 197,
+          "agi": 211,
+          "hp": 1509,
+          "combatPower": 1120.25,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "무키베츠",
           "level": 134,
           "atk": 330,
@@ -5562,17 +5573,6 @@
           "agi": 207,
           "hp": 1483,
           "combatPower": 1102.75,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "Herakles",
-          "level": 129,
-          "atk": 318,
-          "def": 188,
-          "agi": 200,
-          "hp": 1435,
-          "combatPower": 1064.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -5703,7 +5703,7 @@
     {
       "petName": "레피온(환)",
       "sub": "레피온 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=647&sst=wr_hit&sod=asc&sop=and&page=21",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=647&sst=wr_hit&sod=asc&sop=and&page=22",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/de119d8f2a6960b83e8b42a005a36a06_TSMZb3f1_01f51c6038ae9e50e5d0c3e0052fa9b5dae440ef.gif",
       "rankings": [
         {
@@ -5720,12 +5720,12 @@
         {
           "rank": 2,
           "nickname": "최강록",
-          "level": 148,
-          "atk": 342,
-          "def": 204,
-          "agi": 251,
-          "hp": 1603,
-          "combatPower": 1197.75,
+          "level": 149,
+          "atk": 345,
+          "def": 205,
+          "agi": 252,
+          "hp": 1614,
+          "combatPower": 1205.5,
           "combatPowerType": "calculated"
         },
         {
@@ -5801,7 +5801,7 @@
         },
         {
           "rank": 2,
-          "nickname": "엥문",
+          "nickname": "기유",
           "level": 150,
           "atk": 351,
           "def": 199,
@@ -5867,7 +5867,7 @@
     {
       "petName": "로제로스",
       "sub": "후원 보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=970&sst=wr_hit&sod=asc&sop=and&page=3",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=970&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/664311144506fe0f234a9d971d7948b4_r9EVYsHK_910f5dc47bc5a72c1369c7dbaa245a359473b705.webp",
       "rankings": [
         {
@@ -5913,6 +5913,17 @@
         },
         {
           "rank": 2,
+          "nickname": "Artemis",
+          "level": 150,
+          "atk": 387,
+          "def": 212,
+          "agi": 262,
+          "hp": 1678,
+          "combatPower": 1280.5,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "파탄",
           "level": 150,
           "atk": 382,
@@ -5921,24 +5932,13 @@
           "hp": 1672,
           "combatPower": 1275,
           "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "차코",
-          "level": 150,
-          "atk": 385,
-          "def": 213,
-          "agi": 260,
-          "hp": 1641,
-          "combatPower": 1268.25,
-          "combatPowerType": "calculated"
         }
       ]
     },
     {
       "petName": "로즈란",
       "sub": "듀얼",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=706&sst=wr_hit&sod=asc&sop=and&page=15",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=706&sst=wr_hit&sod=asc&sop=and&page=16",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d950d3e7d6bceb6851d7132137c27589_o2Kbvhs0_e448232963cff5c0993bb75f4965d924ad0ceee5.gif",
       "rankings": []
     },
@@ -6068,7 +6068,7 @@
     {
       "petName": "루가(각)",
       "sub": "오르곤 각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=771&sst=wr_hit&sod=asc&sop=and&page=13",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=771&sst=wr_hit&sod=asc&sop=and&page=14",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e4f81796c4e8066be9c504218d83ec4e_5T7YxUgA_c32386292b6ded1655c8acff0f5b72a567f7055b.webp",
       "rankings": [
         {
@@ -6232,7 +6232,7 @@
     {
       "petName": "르돈",
       "sub": "페트 진화(변종)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=439&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=439&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/ae6824570dbfc8074b91ceef644be772_oOAUbI4a_1de18925f61d5e78c87c145ca96af6bfc1e7682a.gif",
       "rankings": [
         {
@@ -6355,7 +6355,7 @@
     {
       "petName": "리바이어던(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=913&sst=wr_hit&sod=asc&sop=and&page=6",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=913&sst=wr_hit&sod=asc&sop=and&page=5",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d6c8eb0e60410b156a8e7901db30782c_yEl7Ypu3_23efe79dac6a210e59d973cf0096a85704c1b853.webp",
       "rankings": [
         {
@@ -6560,7 +6560,7 @@
     {
       "petName": "리어룬",
       "sub": "라돈타 80층",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=701&sst=wr_hit&sod=asc&sop=and&page=18",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=701&sst=wr_hit&sod=asc&sop=and&page=17",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/f5b43ddfda9dbe12deee6fa50f96be6c_yEIj70Po_9bb6ebe8a3816a13702e1aafa76763d3820cf0d1.gif",
       "rankings": [
         {
@@ -6700,33 +6700,14 @@
       ]
     },
     {
-      "petName": "리오라(환)",
-      "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=939&sst=wr_hit&sod=asc&sop=and&page=5",
-      "imageUrl": "https://www.hwansoo.top/data/file/pets/ac98d979f3141c823781c32b6ff04883_4YSr7N5x_974bd5673657c284ead2f2ec9177856b42f3d2d4.webp",
-      "rankings": [
-        {
-          "rank": 1,
-          "nickname": "수박2호",
-          "level": 120,
-          "atk": 301,
-          "def": 153,
-          "agi": 191,
-          "hp": 1349,
-          "combatPower": 982.25,
-          "combatPowerType": "calculated"
-        }
-      ]
-    },
-    {
       "petName": "마그북",
       "sub": "금화페트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=483&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=483&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/03ac33795b73aa81658a3dc691c10bc3_AC7YTobU_f0b8da1909971d743f53c53c9c84f9e1202b18ed.gif",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "하람",
+          "nickname": "가블형",
           "level": 140,
           "atk": 312,
           "def": 355,
@@ -6789,13 +6770,13 @@
         },
         {
           "rank": 3,
-          "nickname": "야마",
-          "level": 147,
-          "atk": 335,
-          "def": 380,
-          "agi": 75,
-          "hp": 1612,
-          "combatPower": 1193,
+          "nickname": "Omegamon",
+          "level": 149,
+          "atk": 342,
+          "def": 387,
+          "agi": 76,
+          "hp": 1636,
+          "combatPower": 1214,
           "combatPowerType": "calculated"
         }
       ]
@@ -6851,7 +6832,7 @@
     {
       "petName": "마모나스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=589&sst=wr_hit&sod=asc&sop=and&page=24",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=589&sst=wr_hit&sod=asc&sop=and&page=23",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/ed18472de85245147f9df5bdb0c7884f_KSqj0dZH_ad2df21fe30a49f8e085bead1d8c5282f27aa1f7.gif",
       "rankings": [
         {
@@ -6940,7 +6921,7 @@
     {
       "petName": "막쿠마",
       "sub": "-",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=571&sst=wr_hit&sod=asc&sop=and&page=24",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=571&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/ade71d98079b209fcfdc425e61692f36_M1UxSuYC_acc0cd62005aa03ce233b6f81015b05a24f6b951.gif",
       "rankings": [
         {
@@ -7398,7 +7379,7 @@
     {
       "petName": "메가기룡",
       "sub": "듀얼 보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=784&sst=wr_hit&sod=asc&sop=and&page=12",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=784&sst=wr_hit&sod=asc&sop=and&page=13",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/1ba6a9e565417644855cc6f0b70d88cc_k9Lzdp3i_3d22f3c09d786cf707d05eb82f21bd3b89d7d42f.webp",
       "rankings": [
         {
@@ -7480,7 +7461,7 @@
     {
       "petName": "메가로돈",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=976&sst=wr_hit&sod=asc&sop=and&page=1",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=976&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/20b26295bc47855cae96d050f4024718_6gGdbyTB_3faf8ed1201c0c2ed197206c142fb6cdb7ecf0a4.webp",
       "rankings": [
         {
@@ -7521,7 +7502,7 @@
     {
       "petName": "메가로스",
       "sub": "+",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=607&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=607&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e14e2a1b747dd3ce1c7d7bedb1920795_BumVlWej_98d91e0ad8d7d95774918182b8821bcc20699f03.gif",
       "rankings": [
         {
@@ -7849,7 +7830,7 @@
     {
       "petName": "메가북이",
       "sub": "맘모스쿠폰 50회 확정",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=543&sst=wr_hit&sod=asc&sop=and&page=24",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=543&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/1d90c9cfa0932389d96971c4182879da_1m2TMuhX_a463f472bfa132150be7491816dad8a1dd0ac6fa.gif",
       "rankings": [
         {
@@ -7890,7 +7871,7 @@
     {
       "petName": "메가북이(환)",
       "sub": "메가북이 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=650&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=650&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/7a8a6b626becbd363f4a7ac415eae05d_eO7zLc5M_219698f9b30314368c739a665e5bca5259e9dba5.gif",
       "rankings": [
         {
@@ -8013,7 +7994,7 @@
     {
       "petName": "메가프라키",
       "sub": "맘모스쿠폰",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=723&sst=wr_hit&sod=asc&sop=and&page=16",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=723&sst=wr_hit&sod=asc&sop=and&page=17",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/631efbac521bd43ced2a1966742b0e6f_LB0PfQ6u_c46d1b2a22a85f3baf8eff452c611705a764fba2.webp",
       "rankings": [
         {
@@ -8283,7 +8264,7 @@
         },
         {
           "rank": 2,
-          "nickname": "오곰",
+          "nickname": "나폴레옹",
           "level": 150,
           "atk": 376,
           "def": 182,
@@ -8310,19 +8291,7 @@
       "sub": "펫 교환 이벤트",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=992&sst=wr_hit&sod=asc&sop=and&page=1",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/423159872619ef9ac9328b9806e3e232_UiT9l28s_700423f833becc5cc8c85cf4d700733cdf8a0ec7.webp",
-      "rankings": [
-        {
-          "rank": 1,
-          "nickname": "Pazuzu",
-          "level": 128,
-          "atk": 296,
-          "def": 172,
-          "agi": 208,
-          "hp": 1414,
-          "combatPower": 1029.5,
-          "combatPowerType": "calculated"
-        }
-      ]
+      "rankings": []
     },
     {
       "petName": "메르푸스(환)",
@@ -8361,7 +8330,7 @@
         },
         {
           "rank": 3,
-          "nickname": "풀이",
+          "nickname": "Huls",
           "level": 148,
           "atk": 362,
           "def": 166,
@@ -8391,7 +8360,7 @@
         },
         {
           "rank": 2,
-          "nickname": "휴고",
+          "nickname": "연개소문",
           "level": 150,
           "atk": 369,
           "def": 177,
@@ -8669,7 +8638,7 @@
     {
       "petName": "모가로스(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=526&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=526&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_qGIRmZHE_1f9c699887b397c0ba142496c8fc284c8bd83e95.gif",
       "rankings": [
         {
@@ -8767,7 +8736,7 @@
         },
         {
           "rank": 2,
-          "nickname": "제이메르",
+          "nickname": "Lilith",
           "level": 140,
           "atk": 249,
           "def": 254,
@@ -8809,12 +8778,12 @@
         {
           "rank": 2,
           "nickname": "야마토",
-          "level": 132,
-          "atk": 317,
-          "def": 193,
-          "agi": 145,
-          "hp": 1422,
-          "combatPower": 1010.5,
+          "level": 133,
+          "atk": 319,
+          "def": 195,
+          "agi": 146,
+          "hp": 1432,
+          "combatPower": 1018,
           "combatPowerType": "calculated"
         },
         {
@@ -8931,7 +8900,7 @@
         },
         {
           "rank": 2,
-          "nickname": "허슬러",
+          "nickname": "정",
           "level": 148,
           "atk": 314,
           "def": 166,
@@ -8961,7 +8930,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "짠",
+          "nickname": "단",
           "level": 140,
           "atk": 300,
           "def": 194,
@@ -9188,13 +9157,13 @@
         },
         {
           "rank": 3,
-          "nickname": "Binsalman",
+          "nickname": "헉스",
           "level": 140,
           "atk": 326,
-          "def": 315,
+          "def": 312,
           "agi": 70,
-          "hp": 1693,
-          "combatPower": 1134.25,
+          "hp": 1651,
+          "combatPower": 1120.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -9236,6 +9205,47 @@
           "agi": 99,
           "hp": 1844,
           "combatPower": 1268,
+          "combatPowerType": "calculated"
+        }
+      ]
+    },
+    {
+      "petName": "바이론",
+      "sub": "레이드",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=993&sst=wr_hit&sod=asc&sop=and&page=1",
+      "imageUrl": "https://www.hwansoo.top/data/file/pets/43f9623647314a74aae473d81b2a6a72_KcdME29j_6b85eab34cbe5a0fd16f332c7a52b22f7ec98057.webp",
+      "rankings": [
+        {
+          "rank": 1,
+          "nickname": "뽀짝이",
+          "level": 148,
+          "atk": 330,
+          "def": 345,
+          "agi": 97,
+          "hp": 1679,
+          "combatPower": 1191.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
+          "nickname": "오십견",
+          "level": 140,
+          "atk": 314,
+          "def": 324,
+          "agi": 92,
+          "hp": 1596,
+          "combatPower": 1129,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
+          "nickname": "카사카",
+          "level": 140,
+          "atk": 313,
+          "def": 324,
+          "agi": 92,
+          "hp": 1596,
+          "combatPower": 1128,
           "combatPowerType": "calculated"
         }
       ]
@@ -9325,7 +9335,7 @@
     {
       "petName": "반기노(진)",
       "sub": "페트 진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=446&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=446&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/947f3a9f1c0af94d20efb0ab0e3a710b_OI1jZNRB_e6951186a2f4b7788cff5c64d1956c3b0e070443.gif",
       "rankings": [
         {
@@ -9489,12 +9499,12 @@
     {
       "petName": "반보로(환)",
       "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=451&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=451&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a73ac1e8b1d3a49dfc44c5c95fd4823a_b5lNqAro_3badf1a5598e6dfadb33bc845e287201c6d07eb3.webp",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "묵야",
+          "nickname": "그림자",
           "level": 150,
           "atk": 371,
           "def": 225,
@@ -9529,7 +9539,7 @@
     },
     {
       "petName": "배모티스",
-      "sub": "필드포획",
+      "sub": "획득불가",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=963&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/664311144506fe0f234a9d971d7948b4_isl3eGMx_f1d635a51430c6b2679938a7f288f8e9e0e20023.webp",
       "rankings": []
@@ -9619,7 +9629,7 @@
     {
       "petName": "백호(각)",
       "sub": "페트각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=803&sst=wr_hit&sod=asc&sop=and&page=13",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=803&sst=wr_hit&sod=asc&sop=and&page=14",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/de119d8f2a6960b83e8b42a005a36a06_6noIlJba_55da83c67f787f1ee12cab24fd434d9c74fb7b50.webp",
       "rankings": [
         {
@@ -9947,7 +9957,7 @@
     {
       "petName": "베로보크",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=28&sst=wr_hit&sod=asc&sop=and&page=41",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=28&sst=wr_hit&sod=asc&sop=and&page=42",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/93dd7ef571ef9eea5ac5db9606314142_yd1Xw0rH_7864d727d7a8e1d3a1f6ec8b1107347e53225f6e.webp",
       "rankings": [
         {
@@ -10127,6 +10137,17 @@
         },
         {
           "rank": 2,
+          "nickname": "喻博超",
+          "level": 140,
+          "atk": 299,
+          "def": 184,
+          "agi": 238,
+          "hp": 1381,
+          "combatPower": 1066.25,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "재달잉",
           "level": 140,
           "atk": 299,
@@ -10134,17 +10155,6 @@
           "agi": 239,
           "hp": 1373,
           "combatPower": 1065.25,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "후추",
-          "level": 140,
-          "atk": 297,
-          "def": 185,
-          "agi": 238,
-          "hp": 1372,
-          "combatPower": 1063,
           "combatPowerType": "calculated"
         }
       ]
@@ -10193,7 +10203,7 @@
     {
       "petName": "베루루(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=454&sst=wr_hit&sod=asc&sop=and&page=34",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=454&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2b6e724b50690c350cf28fdf6dbfbcb4_ut5B4kFI_d67468e7c8b77f0bbac10783a741cb475137af64.gif",
       "rankings": [
         {
@@ -10234,7 +10244,7 @@
     {
       "petName": "베루루르",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=455&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=455&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8666bd963ca8a6dc033ebcd60750c57e_1YUPoZXj_14c1de6bd680a6b1fa7875cc7897fc99df5230a8.gif",
       "rankings": [
         {
@@ -10275,7 +10285,7 @@
     {
       "petName": "베르",
       "sub": "페트진화(변종)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=458&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=458&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/b01b902109333fc0f5406a267d842b4b_qcSloVkx_cee53f49b9332555ad29566c15ebdf4cf7c5c818.gif",
       "rankings": [
         {
@@ -10332,6 +10342,17 @@
         },
         {
           "rank": 2,
+          "nickname": "喻博超",
+          "level": 140,
+          "atk": 293,
+          "def": 201,
+          "agi": 216,
+          "hp": 1420,
+          "combatPower": 1065,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "또루푸루",
           "level": 140,
           "atk": 290,
@@ -10339,17 +10360,6 @@
           "agi": 215,
           "hp": 1422,
           "combatPower": 1061.5,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "헉스",
-          "level": 140,
-          "atk": 291,
-          "def": 200,
-          "agi": 216,
-          "hp": 1416,
-          "combatPower": 1061,
           "combatPowerType": "calculated"
         }
       ]
@@ -10439,7 +10449,7 @@
     {
       "petName": "베르가르",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=500&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=500&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8d09fbf3f064bc2c9d50668078c22537_5zltnNVF_b6f5cb48319b311e0a44e91bf550d501134dbf39.gif",
       "rankings": [
         {
@@ -10529,7 +10539,7 @@
     {
       "petName": "베르푸스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=461&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=461&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/22c7ffb21a74c75e1926d57513a375cf_6Bp4jzVq_7a7cbf1808103f3222046aa6d6b6dc0cf1334eac.gif",
       "rankings": [
         {
@@ -10545,7 +10555,7 @@
         },
         {
           "rank": 2,
-          "nickname": "밤우리",
+          "nickname": "양문꽃제비",
           "level": 150,
           "atk": 327,
           "def": 176,
@@ -10709,7 +10719,7 @@
         },
         {
           "rank": 2,
-          "nickname": "빵빵이",
+          "nickname": "김옥지",
           "level": 140,
           "atk": 250,
           "def": 236,
@@ -10762,12 +10772,12 @@
         {
           "rank": 3,
           "nickname": "GTO",
-          "level": 149,
-          "atk": 298,
-          "def": 180,
-          "agi": 261,
-          "hp": 1495,
-          "combatPower": 1112.75,
+          "level": 150,
+          "atk": 300,
+          "def": 181,
+          "agi": 263,
+          "hp": 1505,
+          "combatPower": 1120.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -10780,7 +10790,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "Ares",
+          "nickname": "Res",
           "level": 150,
           "atk": 314,
           "def": 204,
@@ -10792,12 +10802,12 @@
         {
           "rank": 2,
           "nickname": "키아나",
-          "level": 145,
-          "atk": 304,
-          "def": 197,
-          "agi": 270,
-          "hp": 1520,
-          "combatPower": 1151,
+          "level": 146,
+          "atk": 306,
+          "def": 198,
+          "agi": 272,
+          "hp": 1530,
+          "combatPower": 1158.5,
           "combatPowerType": "calculated"
         },
         {
@@ -10816,7 +10826,7 @@
     {
       "petName": "본드래곤",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=194&sst=wr_hit&sod=asc&sop=and&page=39",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=194&sst=wr_hit&sod=asc&sop=and&page=40",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/813209c1e328c5fb94be5d6007dba828_P6lEYtcr_1453d1998c40ebbef226e32eb954a6999a2e957d.gif",
       "rankings": [
         {
@@ -10898,7 +10908,7 @@
     {
       "petName": "볼케",
       "sub": "온천랜드퀘스트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=634&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=634&sst=wr_hit&sod=asc&sop=and&page=24",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/c3419bb01568fab12ae057146f69fd41_s1ZtPJWI_dc793eeb077c60454761b1b660a689784327afb7.gif",
       "rankings": [
         {
@@ -10980,7 +10990,7 @@
     {
       "petName": "봉봉",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=506&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=506&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/84563ac1b8e9fc56251caf5f335d0095_GBoecifm_340d86c61f6ec2c8f27c8ae1c1883836d0815592.gif",
       "rankings": [
         {
@@ -11103,12 +11113,12 @@
     {
       "petName": "부르돈",
       "sub": "오형제 / 필드",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=53&sst=wr_hit&sod=asc&sop=and&page=47",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=53&sst=wr_hit&sod=asc&sop=and&page=48",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_qi7l0Z58_a0fe2d5dfb72dad8cd48852eb319061d9ed19b17.webp",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "율이아빠",
+          "nickname": "이유식이",
           "level": 140,
           "atk": 329,
           "def": 191,
@@ -11131,12 +11141,12 @@
         {
           "rank": 3,
           "nickname": "후추",
-          "level": 139,
-          "atk": 322,
-          "def": 189,
-          "agi": 199,
-          "hp": 1442,
-          "combatPower": 1070.5,
+          "level": 140,
+          "atk": 325,
+          "def": 190,
+          "agi": 201,
+          "hp": 1452,
+          "combatPower": 1079,
           "combatPowerType": "calculated"
         }
       ]
@@ -11185,7 +11195,7 @@
     {
       "petName": "부르돈(환)",
       "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=441&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=441&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a73ac1e8b1d3a49dfc44c5c95fd4823a_YSqcRCT5_f9d923ffc75f9d92ff24404f2fc7b49138ca69b8.webp",
       "rankings": [
         {
@@ -11436,7 +11446,18 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "Nemesis",
+          "nickname": "다내꺼",
+          "level": 141,
+          "atk": 235,
+          "def": 200,
+          "agi": 259,
+          "hp": 1408,
+          "combatPower": 1046,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
+          "nickname": "쇽이",
           "level": 141,
           "atk": 235,
           "def": 201,
@@ -11446,7 +11467,7 @@
           "combatPowerType": "calculated"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "nickname": "오십견",
           "level": 140,
           "atk": 233,
@@ -11454,17 +11475,6 @@
           "agi": 259,
           "hp": 1394,
           "combatPower": 1038.5,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "오십견",
-          "level": 140,
-          "atk": 232,
-          "def": 200,
-          "agi": 259,
-          "hp": 1389,
-          "combatPower": 1038.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -11513,7 +11523,7 @@
     {
       "petName": "블랙드래곤",
       "sub": "일반페트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=719&sst=wr_hit&sod=asc&sop=and&page=14",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=719&sst=wr_hit&sod=asc&sop=and&page=13",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/f59809cad23c0d66cb72f4553707d871_78nlftTk_e01608bce49fa0d021d9f7041e9a4ac9a7a4bf8b.webp",
       "rankings": [
         {
@@ -11718,7 +11728,7 @@
     {
       "petName": "블루문",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=496&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=496&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8d09fbf3f064bc2c9d50668078c22537_XKIx4a6W_6336b3282114a873c96dff4b9ea80ad784bebb37.gif",
       "rankings": [
         {
@@ -11827,7 +11837,7 @@
         },
         {
           "rank": 3,
-          "nickname": "Cinderella",
+          "nickname": "헥터",
           "level": 150,
           "atk": 387,
           "def": 262,
@@ -11971,7 +11981,7 @@
     {
       "petName": "사이록스",
       "sub": "금화상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=509&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=509&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/7ec0a8d36ec351956b180c3e73bb359b_s8wmQg3i_e3812e9358cb56befd73a821897aa98deb864cdc.gif",
       "rankings": [
         {
@@ -12042,7 +12052,7 @@
     {
       "petName": "산타로스(환)",
       "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=821&sst=wr_hit&sod=asc&sop=and&page=10",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=821&sst=wr_hit&sod=asc&sop=and&page=11",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d1f57292cd9ff51b82b4244585ec9895_rZzaSMCY_86ae36dfd55904a103b9a71203a2b29ac99668ea.webp",
       "rankings": [
         {
@@ -12077,7 +12087,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "정",
+          "nickname": "Jasmine",
           "level": 150,
           "atk": 347,
           "def": 202,
@@ -12266,7 +12276,7 @@
     {
       "petName": "샤베르(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=617&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=617&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/03c3933299209c194616a47ccce9eedb_QkhFu84r_bcf62f1cea3891c6fc96b8009680178df79ecab5.gif",
       "rankings": [
         {
@@ -12430,7 +12440,7 @@
     {
       "petName": "샤크라",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=491&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=491&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/91aa7847d9a97fff130c0f6efa8cfb40_Bd6qK5tl_8bc9cd662c23752d2fc45001d97fe9971a109ff1.gif",
       "rankings": [
         {
@@ -12471,7 +12481,7 @@
     {
       "petName": "샤크라",
       "sub": "금화 페트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=292&sst=wr_hit&sod=asc&sop=and&page=37",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=292&sst=wr_hit&sod=asc&sop=and&page=36",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/28864e55f436525fad7ce1ccb86537d3_wYd7eq09_f3d2c84f865b3bed015d24848be1bec8b4a83b4e.gif",
       "rankings": [
         {
@@ -12553,7 +12563,7 @@
     {
       "petName": "샤크라이",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=492&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=492&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/eb980333af7818fefd758ebcb0383985_wSChocNI_d63967434562ef781744b0ae8712824baf44d69d.gif",
       "rankings": [
         {
@@ -12570,12 +12580,12 @@
         {
           "rank": 2,
           "nickname": "별난바",
-          "level": 129,
-          "atk": 283,
-          "def": 173,
-          "agi": 216,
-          "hp": 1394,
-          "combatPower": 1020.5,
+          "level": 131,
+          "atk": 287,
+          "def": 175,
+          "agi": 219,
+          "hp": 1415,
+          "combatPower": 1034.75,
           "combatPowerType": "calculated"
         },
         {
@@ -12611,12 +12621,12 @@
         {
           "rank": 2,
           "nickname": "별난바",
-          "level": 129,
-          "atk": 283,
-          "def": 173,
-          "agi": 216,
-          "hp": 1394,
-          "combatPower": 1020.5,
+          "level": 131,
+          "atk": 287,
+          "def": 175,
+          "agi": 219,
+          "hp": 1415,
+          "combatPower": 1034.75,
           "combatPowerType": "calculated"
         },
         {
@@ -12635,7 +12645,7 @@
     {
       "petName": "샤크라이(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=749&sst=wr_hit&sod=asc&sop=and&page=16",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=749&sst=wr_hit&sod=asc&sop=and&page=15",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/af124408d977f9fbd4f314f79b1c9e31_PbJa4sqQ_a74794abcc67d135921f652fd9080661f7d03d61.gif",
       "rankings": [
         {
@@ -12681,35 +12691,35 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "Binsalman",
+          "nickname": "미나리나물",
           "level": 140,
-          "atk": 310,
-          "def": 184,
-          "agi": 237,
-          "hp": 1511,
-          "combatPower": 1108.75,
+          "atk": 308,
+          "def": 185,
+          "agi": 235,
+          "hp": 1456,
+          "combatPower": 1092,
           "combatPowerType": "calculated"
         },
         {
           "rank": 2,
-          "nickname": "Mr.Everything",
-          "level": 140,
-          "atk": 309,
-          "def": 186,
-          "agi": 234,
-          "hp": 1506,
-          "combatPower": 1105.5,
+          "nickname": "뇨끼",
+          "level": 130,
+          "atk": 288,
+          "def": 173,
+          "agi": 219,
+          "hp": 1409,
+          "combatPower": 1032.25,
           "combatPowerType": "calculated"
         },
         {
           "rank": 3,
-          "nickname": "설월",
-          "level": 140,
-          "atk": 310,
-          "def": 186,
-          "agi": 235,
-          "hp": 1487,
-          "combatPower": 1102.75,
+          "nickname": "킴나우",
+          "level": 128,
+          "atk": 284,
+          "def": 170,
+          "agi": 215,
+          "hp": 1389,
+          "combatPower": 1016.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -12744,7 +12754,7 @@
         },
         {
           "rank": 3,
-          "nickname": "~뿡이",
+          "nickname": "뿡이~",
           "level": 150,
           "atk": 341,
           "def": 208,
@@ -12758,7 +12768,7 @@
     {
       "petName": "설표",
       "sub": "금화상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=568&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=568&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/5eb789257d518b410c98f3a64c17a901_liEXJKvH_9f91e769f20656c92c6b78010b06ee8b50f86d3c.gif",
       "rankings": [
         {
@@ -12799,7 +12809,7 @@
     {
       "petName": "설표(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=536&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=536&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/5ae6d3fc1fd356babbf8a23c6eb08b39_A8xCwcDN_79289adcde1f6e602e07a19fc64cd18e013c42df.gif",
       "rankings": [
         {
@@ -12815,7 +12825,7 @@
         },
         {
           "rank": 2,
-          "nickname": "강호두",
+          "nickname": "김병지",
           "level": 150,
           "atk": 356,
           "def": 186,
@@ -12840,7 +12850,7 @@
     {
       "petName": "설표(환)",
       "sub": "페트환",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=567&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=567&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d3d717da0c96917ccbc224842f9c9e51_qXCalPDh_fed140176666f7c48f853ac80b3afb44bc40e11c.gif",
       "rankings": [
         {
@@ -12989,7 +12999,7 @@
     {
       "petName": "수마",
       "sub": "맘모스쿠폰",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=556&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=556&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/5c4eb7b3c715198694de80efa2fce410_wpvmYfTu_c48e772fe6ebc7a58d26a887503e20038a85bf13.gif",
       "rankings": [
         {
@@ -13057,7 +13067,7 @@
         },
         {
           "rank": 3,
-          "nickname": "암살자",
+          "nickname": "암살자에라",
           "level": 150,
           "atk": 374,
           "def": 256,
@@ -13071,7 +13081,7 @@
     {
       "petName": "수마(변종)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=574&sst=wr_hit&sod=asc&sop=and&page=23",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=574&sst=wr_hit&sod=asc&sop=and&page=24",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/404120487e6da3a9821cdc27fc962344_BZHNEg6D_749c54ffce3c22a1f9b85e02e42f244f03985759.gif",
       "rankings": [
         {
@@ -13098,7 +13108,7 @@
         },
         {
           "rank": 3,
-          "nickname": "갓시즈",
+          "nickname": "포뇨",
           "level": 146,
           "atk": 341,
           "def": 246,
@@ -13112,7 +13122,7 @@
     {
       "petName": "수마(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=559&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=559&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2611118ced7875c0e26376e5e8c5bba6_SHxJbIfp_df16cd29e845e22383dd8a9a8a0951f6422d9372.gif",
       "rankings": [
         {
@@ -13183,7 +13193,7 @@
     {
       "petName": "수복어(신)",
       "sub": "수복어 변신",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=878&sst=wr_hit&sod=asc&sop=and&page=7",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=878&sst=wr_hit&sod=asc&sop=and&page=8",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a6c2104f518c7b9b919f5139e51e20d2_1Ykj2tJi_ced87bacfe2a8c922ec314512bbb1978ed7d70b1.webp",
       "rankings": []
     },
@@ -13277,17 +13287,6 @@
         },
         {
           "rank": 2,
-          "nickname": "힘캐",
-          "level": 148,
-          "atk": 359,
-          "def": 178,
-          "agi": 256,
-          "hp": 1558,
-          "combatPower": 1182.5,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
           "nickname": "RKO",
           "level": 148,
           "atk": 361,
@@ -13413,7 +13412,7 @@
     },
     {
       "petName": "스텐토스",
-      "sub": "쟈쟈의 영옹",
+      "sub": "획득불가",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=980&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_bPmQ7NYO_7fb5c1207bf7820cc4005c9166c6d3072f341352.webp",
       "rankings": []
@@ -13585,14 +13584,14 @@
     {
       "petName": "신백호(환)",
       "sub": "신백호 환",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=644&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=644&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/de119d8f2a6960b83e8b42a005a36a06_jnHrs4d8_42a342d4a8cc12fb3fb3c7d95ef80ace192dcd0d.gif",
       "rankings": []
     },
     {
       "petName": "실버로스",
       "sub": "만모 포획처(희귀)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=630&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=630&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/b58882f037e4bf0e9a4bb3dbc183ddb7_nRPElZH8_d9c0546796fe1297482d5c402765cf22f919220d.gif",
       "rankings": [
         {
@@ -13633,7 +13632,7 @@
     {
       "petName": "실버우리",
       "sub": "카루타나 복권 1등",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=9&sst=wr_hit&sod=asc&sop=and&page=36",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=9&sst=wr_hit&sod=asc&sop=and&page=35",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/01325dc66634aaa796b20ba2d9d08d74_SzXDdLK8_6e9bd6e2f54db3c1c0bfd3e22bfe40d3dccbeb27.gif",
       "rankings": [
         {
@@ -13720,13 +13719,24 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "휴고",
-          "level": 121,
-          "atk": 278,
-          "def": 138,
-          "agi": 212,
-          "hp": 1226,
-          "combatPower": 934.5,
+          "nickname": "진타",
+          "level": 126,
+          "atk": 297,
+          "def": 159,
+          "agi": 233,
+          "hp": 1352,
+          "combatPower": 1027,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
+          "nickname": "진타",
+          "level": 124,
+          "atk": 294,
+          "def": 152,
+          "agi": 229,
+          "hp": 1329,
+          "combatPower": 1007.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -13739,7 +13749,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "연개소문",
+          "nickname": "휴고",
           "level": 150,
           "atk": 372,
           "def": 206,
@@ -13976,14 +13986,26 @@
     {
       "petName": "아르칸",
       "sub": "맘쿠 특등상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=972&sst=wr_hit&sod=asc&sop=and&page=2",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=972&sst=wr_hit&sod=asc&sop=and&page=3",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/664311144506fe0f234a9d971d7948b4_0CgrnHeZ_679a88c1fb32b9afe19b87bc73c72592690356b7.webp",
-      "rankings": []
+      "rankings": [
+        {
+          "rank": 1,
+          "nickname": "Pazuzu",
+          "level": 127,
+          "atk": 266,
+          "def": 130,
+          "agi": 277,
+          "hp": 1267,
+          "combatPower": 989.75,
+          "combatPowerType": "calculated"
+        }
+      ]
     },
     {
       "petName": "아르칸(환)",
       "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=971&sst=wr_hit&sod=asc&sop=and&page=3",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=971&sst=wr_hit&sod=asc&sop=and&page=4",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/664311144506fe0f234a9d971d7948b4_OWI94RCh_315d9c4cd4e571722edb21998cd68246d88d720c.webp",
       "rankings": [
         {
@@ -13999,7 +14021,7 @@
         },
         {
           "rank": 2,
-          "nickname": "연개소문",
+          "nickname": "휴고",
           "level": 150,
           "atk": 331,
           "def": 164,
@@ -14010,7 +14032,7 @@
         },
         {
           "rank": 3,
-          "nickname": "Elsa",
+          "nickname": "뿐사",
           "level": 150,
           "atk": 330,
           "def": 164,
@@ -14152,6 +14174,17 @@
       "rankings": [
         {
           "rank": 1,
+          "nickname": "시로",
+          "level": 149,
+          "atk": 336,
+          "def": 214,
+          "agi": 243,
+          "hp": 1631,
+          "combatPower": 1200.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
           "nickname": "빵빠레",
           "level": 148,
           "atk": 336,
@@ -14159,17 +14192,6 @@
           "agi": 240,
           "hp": 1621,
           "combatPower": 1195.25,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 2,
-          "nickname": "시로",
-          "level": 148,
-          "atk": 334,
-          "def": 212,
-          "agi": 241,
-          "hp": 1620,
-          "combatPower": 1192,
           "combatPowerType": "calculated"
         },
         {
@@ -14188,12 +14210,12 @@
     {
       "petName": "아마란스",
       "sub": "아마란진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=578&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=578&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/14d2f3b67c39a00590cc2a1e04ea2874_A2GhdfPs_fd9a3b7fc9796f5377bc2d4938c2ced52a01c2e6.gif",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "모니곰",
+          "nickname": "모니코",
           "level": 145,
           "atk": 341,
           "def": 221,
@@ -14764,6 +14786,17 @@
           "hp": 1485,
           "combatPower": 1124.25,
           "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
+          "nickname": "아.",
+          "level": 123,
+          "atk": 294,
+          "def": 136,
+          "agi": 238,
+          "hp": 1313,
+          "combatPower": 996.25,
+          "combatPowerType": "calculated"
         }
       ]
     },
@@ -14786,7 +14819,7 @@
         },
         {
           "rank": 2,
-          "nickname": "빛",
+          "nickname": "코드",
           "level": 150,
           "atk": 370,
           "def": 177,
@@ -14893,14 +14926,14 @@
     {
       "petName": "어린 레드 드래곤",
       "sub": "후원보상페트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=551&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=551&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/ecd1ee826bab39299b05521028597a02_UZbcPgRW_229e762c01056a39a136afdfbc6dc2ca5387b30d.gif",
       "rankings": []
     },
     {
       "petName": "어린 청주작",
       "sub": "지원페트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=652&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=652&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/348e7abed31cfbcc5d24515354cc98d2_IetvFJHa_da4707e5d8b58ab16b7295a03ed88f831df1ec40.gif",
       "rankings": [
         {
@@ -14948,7 +14981,7 @@
     {
       "petName": "어린풍백",
       "sub": "전투포인트상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=658&sst=wr_hit&sod=asc&sop=and&page=20",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=658&sst=wr_hit&sod=asc&sop=and&page=21",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/5b53b6086752e86f989da93f9ba93f48_lBnGymop_9a5c1b6e3867890986003761c29580da1d5e27fb.gif",
       "rankings": [
         {
@@ -15035,7 +15068,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "요마",
+          "nickname": "길거리인생",
           "level": 148,
           "atk": 329,
           "def": 368,
@@ -15384,7 +15417,7 @@
     {
       "petName": "오르곤",
       "sub": "용왕 모가로스 퀘스트",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=121&sst=wr_hit&sod=asc&sop=and&page=48",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=121&sst=wr_hit&sod=asc&sop=and&page=49",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/4f1d386bbbfdd91ddddc81dc6878bde0_IbxO9Uk4_d7bb0f8536f2df90cef558804138209bb452e376.webp",
       "rankings": [
         {
@@ -15425,7 +15458,7 @@
     {
       "petName": "오르곤(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=524&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=524&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_Pq1IgGY3_cca81564478bff0852e6ff361efa0502d022f3f9.gif",
       "rankings": [
         {
@@ -15493,7 +15526,7 @@
         },
         {
           "rank": 3,
-          "nickname": "비주류매니아",
+          "nickname": "비주류카카",
           "level": 150,
           "atk": 338,
           "def": 264,
@@ -15597,7 +15630,7 @@
     {
       "petName": "오투투(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=518&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=518&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_YKuLEV09_1cfe859e1d180507162db630ff9d02762f0f2ac5.gif",
       "rankings": [
         {
@@ -15638,7 +15671,7 @@
     {
       "petName": "오투투(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=519&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=519&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/3f11fd55b38e184ce2a92c7e7976591b_aGVLtwxs_2d556e8cbdb6ca31c135b70a101437ee84d38bb0.webp",
       "rankings": []
     },
@@ -15743,17 +15776,6 @@
         },
         {
           "rank": 2,
-          "nickname": "먀",
-          "level": 140,
-          "atk": 319,
-          "def": 195,
-          "agi": 236,
-          "hp": 1583,
-          "combatPower": 1145.75,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
           "nickname": "Anarchists88",
           "level": 140,
           "atk": 318,
@@ -15891,12 +15913,12 @@
     {
       "petName": "우푸(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=514&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=514&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/3f11fd55b38e184ce2a92c7e7976591b_XryeiP6p_5b360515702de2f9925ad57114554524d651c27a.webp",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "로제",
+          "nickname": "로즈",
           "level": 148,
           "atk": 286,
           "def": 170,
@@ -15932,7 +15954,7 @@
     {
       "petName": "우푸(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=515&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=515&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_AQMlCYD8_a5df67baac9c277e9cf7adf365e41cbbbe5b126a.gif",
       "rankings": [
         {
@@ -15973,7 +15995,7 @@
     {
       "petName": "울푸스",
       "sub": "일일 레이드 보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=148&sst=wr_hit&sod=asc&sop=and&page=39",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=148&sst=wr_hit&sod=asc&sop=and&page=38",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/903da6811abd9da7aa935745228c6f36_dkcZ9Qb7_60236208f779e55a3c19c97f451ee12606e57182.gif",
       "rankings": [
         {
@@ -16014,7 +16036,7 @@
     {
       "petName": "울푸스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=595&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=595&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/712f65393ea5049d64b68646db7e2bc9_bSiUOITB_93b888f99935069ca62f67ae2e1bc1e10339feed.gif",
       "rankings": [
         {
@@ -16124,12 +16146,12 @@
         {
           "rank": 3,
           "nickname": "별난바",
-          "level": 148,
-          "atk": 342,
-          "def": 354,
+          "level": 149,
+          "atk": 344,
+          "def": 357,
           "agi": 89,
-          "hp": 1888,
-          "combatPower": 1257,
+          "hp": 1901,
+          "combatPower": 1265.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -16195,12 +16217,12 @@
         {
           "rank": 2,
           "nickname": "태촌",
-          "level": 131,
-          "atk": 311,
-          "def": 188,
-          "agi": 202,
-          "hp": 1487,
-          "combatPower": 1072.75,
+          "level": 138,
+          "atk": 327,
+          "def": 198,
+          "agi": 212,
+          "hp": 1564,
+          "combatPower": 1128,
           "combatPowerType": "calculated"
         }
       ]
@@ -16249,7 +16271,7 @@
     {
       "petName": "이루(변종)",
       "sub": "진화의 열매(이루)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=465&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=465&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/267f7d173179be9cb5095537e82f838c_VSq7841n_420da39a9ef86362260e6408890d85b933a9e12c.gif",
       "rankings": [
         {
@@ -16642,12 +16664,12 @@
         {
           "rank": 2,
           "nickname": "쫌쫌따리",
-          "level": 128,
-          "atk": 312,
-          "def": 159,
-          "agi": 216,
-          "hp": 1354,
-          "combatPower": 1025.5,
+          "level": 129,
+          "atk": 315,
+          "def": 161,
+          "agi": 217,
+          "hp": 1363,
+          "combatPower": 1033.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -16826,7 +16848,7 @@
     {
       "petName": "지가로스",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=498&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=498&sst=wr_hit&sod=asc&sop=and&page=33",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/51c2af6f215eefdcc40e113232911035_Jwb7FiA8_89105334a72461537ca8a830024d55163cdef984.gif",
       "rankings": [
         {
@@ -16867,7 +16889,7 @@
     {
       "petName": "지가로스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=585&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=585&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/50d0d4acc37bd6c57f7cfd0ca78f81b9_6EBdQipX_8647b5af4c23a183b89cc7923badf8edfd1e9fc9.gif",
       "rankings": [
         {
@@ -16883,7 +16905,7 @@
         },
         {
           "rank": 2,
-          "nickname": "킬러리리",
+          "nickname": "노신사",
           "level": 150,
           "atk": 346,
           "def": 258,
@@ -17024,13 +17046,13 @@
         },
         {
           "rank": 3,
-          "nickname": "현재아빠",
+          "nickname": "ABBA",
           "level": 140,
-          "atk": 309,
-          "def": 211,
+          "atk": 311,
+          "def": 212,
           "agi": 181,
-          "hp": 1484,
-          "combatPower": 1072,
+          "hp": 1517,
+          "combatPower": 1083.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -17038,7 +17060,7 @@
     {
       "petName": "지마(각)",
       "sub": "페트각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=985&sst=wr_hit&sod=asc&sop=and&page=1",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=985&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_DJsXoQVa_bf58dad035772d64ae1a702bd3c4c3b36eb87565.webp",
       "rankings": [
         {
@@ -17079,7 +17101,7 @@
     {
       "petName": "지마(변종)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=573&sst=wr_hit&sod=asc&sop=and&page=24",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=573&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/18dad21de87c57d4e87a7450c2794409_1Db78RdI_c439d658c03b200e5c727950a9779fb06ced4428.gif",
       "rankings": [
         {
@@ -17095,6 +17117,17 @@
         },
         {
           "rank": 2,
+          "nickname": "Blackwargreymon",
+          "level": 146,
+          "atk": 355,
+          "def": 232,
+          "agi": 196,
+          "hp": 1655,
+          "combatPower": 1196.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "Colra",
           "level": 140,
           "atk": 340,
@@ -17103,24 +17136,13 @@
           "hp": 1587,
           "combatPower": 1146.75,
           "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "다아래",
-          "level": 134,
-          "atk": 325,
-          "def": 213,
-          "agi": 187,
-          "hp": 1530,
-          "combatPower": 1107.5,
-          "combatPowerType": "calculated"
         }
       ]
     },
     {
       "petName": "지마(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=561&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=561&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2611118ced7875c0e26376e5e8c5bba6_mrxLI1Gb_969632da9ba530cf942ca1d6fb29b6b123a26587.gif",
       "rankings": [
         {
@@ -17143,17 +17165,6 @@
           "agi": 202,
           "hp": 1658,
           "combatPower": 1199.5,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "창",
-          "level": 124,
-          "atk": 301,
-          "def": 190,
-          "agi": 172,
-          "hp": 1404,
-          "combatPower": 1014,
           "combatPowerType": "calculated"
         }
       ]
@@ -17269,7 +17280,7 @@
     {
       "petName": "지복어(환)",
       "sub": "패트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=865&sst=wr_hit&sod=asc&sop=and&page=8",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=865&sst=wr_hit&sod=asc&sop=and&page=7",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/208c72c4342ab687f2f38043175dd506_tZm9PWUC_8e8e5b39f28da32ac3115eab278361116ee6f49b.webp",
       "rankings": [
         {
@@ -17366,7 +17377,7 @@
     {
       "petName": "천룡",
       "sub": "후원보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=631&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=631&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fed82543e430f0dfbf5c485f4c17a0ba_CYaA8ltK_a6cd77e9a4d2de084d651a425e2e91eaccea411a.webp",
       "rankings": [
         {
@@ -17508,7 +17519,7 @@
     {
       "petName": "청기룡",
       "sub": "전투상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=924&sst=wr_hit&sod=asc&sop=and&page=4",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=924&sst=wr_hit&sod=asc&sop=and&page=5",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/cbe53064142b79b597525595e57c7657_qxscbj3p_96b11bbcfad1691ba737b4a59105c24c3acfc3d5.webp",
       "rankings": [
         {
@@ -17590,7 +17601,7 @@
     {
       "petName": "청룡",
       "sub": "전투포인트상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=669&sst=wr_hit&sod=asc&sop=and&page=20",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=669&sst=wr_hit&sod=asc&sop=and&page=21",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/f190cee7934ff85a0d24eb293d99a8c3_F2UaS8by_7267b4bc64c0d36b4c3ce922fc8b72081b136be3.webp",
       "rankings": [
         {
@@ -17631,7 +17642,7 @@
     {
       "petName": "청룡(각)",
       "sub": "페트 각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=891&sst=wr_hit&sod=asc&sop=and&page=8",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=891&sst=wr_hit&sod=asc&sop=and&page=9",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/61ddf1041c3f6781006a92cff4f960d1_7WdJBh3I_4effcb0cdddcb315fd18ae1dc1cb2fe0a55b7081.webp",
       "rankings": [
         {
@@ -17677,7 +17688,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "대퇴사두근",
+          "nickname": "대퇴이두근",
           "level": 150,
           "atk": 399,
           "def": 246,
@@ -17788,7 +17799,7 @@
         },
         {
           "rank": 3,
-          "nickname": "라면세트",
+          "nickname": "프로도",
           "level": 150,
           "atk": 337,
           "def": 213,
@@ -17802,7 +17813,7 @@
     {
       "petName": "청주작",
       "sub": "어린 청주작 진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=653&sst=wr_hit&sod=asc&sop=and&page=35",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=653&sst=wr_hit&sod=asc&sop=and&page=36",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/6fce171b81244f2a1a91ffe6bf7f7943_6ExOTbqU_6b0b23651c9529b16aa5effc6a2e40c4a023b9bd.gif",
       "rankings": [
         {
@@ -17966,7 +17977,7 @@
     {
       "petName": "초르초르(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=540&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=540&sst=wr_hit&sod=asc&sop=and&page=34",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/5ae6d3fc1fd356babbf8a23c6eb08b39_yZc4LPqX_7e8225100b31507279c239042582661c6df7e86e.gif",
       "rankings": [
         {
@@ -18094,7 +18105,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "아따",
+          "nickname": "cozy",
           "level": 150,
           "atk": 348,
           "def": 210,
@@ -18190,7 +18201,7 @@
     {
       "petName": "카가로스",
       "sub": "스톤 상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=161&sst=wr_hit&sod=asc&sop=and&page=39",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=161&sst=wr_hit&sod=asc&sop=and&page=40",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e7d152a5f1a8b915b29ab29cb826e007_ZdWKgwa0_f67313ab8ee718e5c3077d291695da16960977cc.gif",
       "rankings": [
         {
@@ -18272,7 +18283,7 @@
     {
       "petName": "카루",
       "sub": "후원 보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=302&sst=wr_hit&sod=asc&sop=and&page=37",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=302&sst=wr_hit&sod=asc&sop=and&page=38",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/88591565770705394f95281007d0fa86_PYr7Cwib_b03c2adc6eac3145608a8a14441834c098fbad9f.gif",
       "rankings": [
         {
@@ -18318,7 +18329,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "나찰",
+          "nickname": "Reaper",
           "level": 150,
           "atk": 370,
           "def": 207,
@@ -18370,7 +18381,7 @@
         },
         {
           "rank": 2,
-          "nickname": "노자",
+          "nickname": "천지호",
           "level": 150,
           "atk": 354,
           "def": 188,
@@ -18395,7 +18406,7 @@
     {
       "petName": "카루(진)",
       "sub": "진화의 열매(카루)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=468&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=468&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/beb4afc182a11ad1387be2c5d96f7e16_DgisUhHR_da2cf1440758f33740623645cf8d2ed3d723454c.gif",
       "rankings": [
         {
@@ -18436,7 +18447,7 @@
     {
       "petName": "카르곤",
       "sub": "-",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=598&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=598&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fed82543e430f0dfbf5c485f4c17a0ba_7oGDsYuC_0b1651b3ed5aad467ad8b5faf39946f1dc061bf7.webp",
       "rankings": [
         {
@@ -18477,7 +18488,7 @@
     {
       "petName": "카르곤(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=599&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=599&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d13416bcab6c530fc33977bf5e0c754f_YraAcx0V_df07c13307e02744bd50793ae1eaf1c6dd76b9c9.gif",
       "rankings": [
         {
@@ -18612,7 +18623,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "연개소문",
+          "nickname": "휴고",
           "level": 150,
           "atk": 387,
           "def": 228,
@@ -18648,7 +18659,7 @@
     {
       "petName": "카무르",
       "sub": "빕 상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=926&sst=wr_hit&sod=asc&sop=and&page=4",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=926&sst=wr_hit&sod=asc&sop=and&page=5",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2b47c6a657169ba99f8b7e81a41b121e_xtdqFwBm_47b87a6695eb0557ff9aac1f88c1fea7ce71492f.webp",
       "rankings": [
         {
@@ -18771,7 +18782,7 @@
     {
       "petName": "카우",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=73&sst=wr_hit&sod=asc&sop=and&page=46",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=73&sst=wr_hit&sod=asc&sop=and&page=47",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_8XGNLOCS_d8ff83754a3e7e1951114164384e76a77285d412.webp",
       "rankings": [
         {
@@ -18853,7 +18864,7 @@
     {
       "petName": "카우거(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=601&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=601&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/c90050ccc07ba14375eaf63b7af44da0_UGRDoYpM_73c3c8c7bd09ddd2eaf43e8621540be5ce27281f.gif",
       "rankings": [
         {
@@ -18894,7 +18905,7 @@
     {
       "petName": "카이저",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=507&sst=wr_hit&sod=asc&sop=and&page=28",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=507&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/9f3fd87492fab7fc403e035c68e29611_Rv2bZzAm_c4ba228b03d627b2c24ca86eeffc24e96377ab9c.gif",
       "rankings": []
     },
@@ -18949,7 +18960,7 @@
     {
       "petName": "카키(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=582&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=582&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d32ee886232a7988cefeac50e0c65e1b_8Tzirva2_7e8caf141edb8e115609855461ac48f592ef780b.webp",
       "rankings": [
         {
@@ -19031,7 +19042,7 @@
     {
       "petName": "칼로스",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=497&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=497&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/4925df4cec84c8b5281e2ed2337554db_r6HXn5O1_0f1a7a6bcd7dba93e7fa5a364a5e9a1feff83cd9.gif",
       "rankings": [
         {
@@ -19061,7 +19072,7 @@
     {
       "petName": "칼로스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=583&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=583&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/10c597da3d7c401c0630401aba35eb50_vaTU8Ae1_2b5a9325c097e8cbe2fe9f1948b3abbaafa2241e.gif",
       "rankings": [
         {
@@ -19102,7 +19113,7 @@
     {
       "petName": "케이비",
       "sub": "초기 지원",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=59&sst=wr_hit&sod=asc&sop=and&page=38",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=59&sst=wr_hit&sod=asc&sop=and&page=39",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_DbEPrNWk_bd201a983d817f726543365c96eeac60c7735494.webp",
       "rankings": [
         {
@@ -19130,12 +19141,12 @@
         {
           "rank": 3,
           "nickname": "창",
-          "level": 136,
-          "atk": 214,
-          "def": 223,
-          "agi": 248,
-          "hp": 1184,
-          "combatPower": 981,
+          "level": 138,
+          "atk": 217,
+          "def": 227,
+          "agi": 252,
+          "hp": 1200,
+          "combatPower": 996,
           "combatPowerType": "calculated"
         }
       ]
@@ -19560,7 +19571,7 @@
     {
       "petName": "쿠쿠(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=580&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=580&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d32ee886232a7988cefeac50e0c65e1b_BYyU1LXu_7910e7fab88d8983224716cf636a583175de34b2.webp",
       "rankings": [
         {
@@ -19683,7 +19694,7 @@
     {
       "petName": "큐이",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=60&sst=wr_hit&sod=asc&sop=and&page=43",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=60&sst=wr_hit&sod=asc&sop=and&page=44",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_tkRI7HUX_003d8e0d37135c9b419eb3b46033a2637b21a183.webp",
       "rankings": [
         {
@@ -19724,7 +19735,7 @@
     {
       "petName": "크랩",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=227&sst=wr_hit&sod=asc&sop=and&page=40",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=227&sst=wr_hit&sod=asc&sop=and&page=39",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d4616e2ab94484be4d7f4e83263a2226_BnYCTKM2_401912bd684129c79f4af3600d3afda94749026a.gif",
       "rankings": [
         {
@@ -19929,7 +19940,7 @@
     {
       "petName": "크루저",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=508&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=508&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fad4f0b53ef7a61514d8e52ed6e9724b_WJcy0FZU_9fab07f363533f0fa678a09dd8aadf3b3fece445.gif",
       "rankings": [
         {
@@ -20139,7 +20150,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "앙♡",
+          "nickname": "콜게이",
           "level": 150,
           "atk": 308,
           "def": 169,
@@ -20175,7 +20186,7 @@
     {
       "petName": "킹고르",
       "sub": "재활용상점, 금화상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=195&sst=wr_hit&sod=asc&sop=and&page=38",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=195&sst=wr_hit&sod=asc&sop=and&page=39",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/813209c1e328c5fb94be5d6007dba828_IvaK1k4x_3d0e7ba2969014c5a9812582b4d4ad58cfa6a72d.gif",
       "rankings": [
         {
@@ -20572,6 +20583,47 @@
       ]
     },
     {
+      "petName": "타키(환)",
+      "sub": "페트환생",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=579&sst=wr_hit&sod=asc&sop=and&page=24",
+      "imageUrl": "https://www.hwansoo.top/data/file/pets/d32ee886232a7988cefeac50e0c65e1b_sGDeihCt_d3c4941301eb136b5ee94a3dbe70329f911caad7.webp",
+      "rankings": [
+        {
+          "rank": 1,
+          "nickname": "푸",
+          "level": 140,
+          "atk": 260,
+          "def": 173,
+          "agi": 294,
+          "hp": 1398,
+          "combatPower": 1076.5,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
+          "nickname": "깔쌈한소년",
+          "level": 140,
+          "atk": 258,
+          "def": 174,
+          "agi": 294,
+          "hp": 1399,
+          "combatPower": 1075.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
+          "nickname": "패딩입고박치기",
+          "level": 140,
+          "atk": 258,
+          "def": 173,
+          "agi": 293,
+          "hp": 1395,
+          "combatPower": 1072.75,
+          "combatPowerType": "calculated"
+        }
+      ]
+    },
+    {
       "petName": "타키온",
       "sub": "얼음성 포인트 상점",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=201&sst=wr_hit&sod=asc&sop=and&page=35",
@@ -20615,7 +20667,7 @@
     {
       "petName": "테라곤",
       "sub": "C코스 랜덤 획득",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=108&sst=wr_hit&sod=asc&sop=and&page=42",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=108&sst=wr_hit&sod=asc&sop=and&page=43",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/f190cee7934ff85a0d24eb293d99a8c3_LMYxIzV3_427773be54929e35bd2a37826d5801fbfb01af9a.webp",
       "rankings": [
         {
@@ -20664,7 +20716,7 @@
     {
       "petName": "테라로스",
       "sub": "기간한정",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=481&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=481&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/0b63a6e4106baa5a58c5c4f0c6f6f921_c45Y3U8m_9cb2fd9818e605fb3020614b21723f4014ce609d.gif",
       "rankings": [
         {
@@ -20746,7 +20798,7 @@
     {
       "petName": "테라비스",
       "sub": "기간한정",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=480&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=480&sst=wr_hit&sod=asc&sop=and&page=24",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/24fec65ab3de674b670bdbf66ea98c5f_AMokK4wg_e36cda799c6ece69f2b2b270d06b79e901f129fd.gif",
       "rankings": [
         {
@@ -20845,12 +20897,12 @@
         {
           "rank": 2,
           "nickname": "빡빡이",
-          "level": 124,
-          "atk": 289,
-          "def": 167,
-          "agi": 186,
-          "hp": 1275,
-          "combatPower": 960.75,
+          "level": 129,
+          "atk": 300,
+          "def": 174,
+          "agi": 193,
+          "hp": 1326,
+          "combatPower": 998.5,
           "combatPowerType": "calculated"
         },
         {
@@ -20940,7 +20992,7 @@
     {
       "petName": "테로노돈(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=655&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=655&sst=wr_hit&sod=asc&sop=and&page=30",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/dacd00a51f9e860a5e27135161a78e2b_mkspl0X7_dabbf9d73e4053a1048e658b6e433bf6f741484e.gif",
       "rankings": [
         {
@@ -21022,7 +21074,7 @@
     {
       "petName": "테르가(환)",
       "sub": "테르가 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=639&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=639&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/de119d8f2a6960b83e8b42a005a36a06_8kpH0Mhv_e2571bdb91032ea4e6ddbc1a72c7104d313b29b6.gif",
       "rankings": [
         {
@@ -21070,7 +21122,7 @@
     {
       "petName": "테이노스(각)",
       "sub": "변종 테이노스에서 각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=680&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=680&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/bc2a4c901e25932d73f25d139f8feb32_uX80FdiL_26394b5a3f5cfbe3800eb80e039453e58adc0a71.webp",
       "rankings": [
         {
@@ -21111,7 +21163,7 @@
     {
       "petName": "테이노스(변종)",
       "sub": "테이노스 진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=436&sst=wr_hit&sod=asc&sop=and&page=35",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=436&sst=wr_hit&sod=asc&sop=and&page=36",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/36f0e3f1c8f4a5d6267063b6ad5d8ade_MyvgNdiA_17b973d09b3b0cd8a68bb00090e36fa0cb306206.gif",
       "rankings": []
     },
@@ -21123,7 +21175,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "도사",
+          "nickname": "김좌진",
           "level": 150,
           "atk": 370,
           "def": 190,
@@ -21224,17 +21276,6 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "반보로",
-          "level": 130,
-          "atk": 305,
-          "def": 137,
-          "agi": 240,
-          "hp": 1345,
-          "combatPower": 1018.25,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 2,
           "nickname": "청",
           "level": 130,
           "atk": 298,
@@ -21249,7 +21290,7 @@
     {
       "petName": "테이루스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=759&sst=wr_hit&sod=asc&sop=and&page=15",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=759&sst=wr_hit&sod=asc&sop=and&page=16",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8171a21f11be9f2d4f13efc2a106e5a4_4zX6qNIp_576db762801a92fc1238f2d404ea16727f749fb1.webp",
       "rankings": [
         {
@@ -21302,7 +21343,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "프로틴괴물",
+          "nickname": "Herakles",
           "level": 150,
           "atk": 341,
           "def": 381,
@@ -21313,7 +21354,7 @@
         },
         {
           "rank": 2,
-          "nickname": "묵야",
+          "nickname": "쥬쥬",
           "level": 150,
           "atk": 341,
           "def": 380,
@@ -21584,7 +21625,7 @@
     {
       "petName": "토우트(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=761&sst=wr_hit&sod=asc&sop=and&page=16",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=761&sst=wr_hit&sod=asc&sop=and&page=15",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/af124408d977f9fbd4f314f79b1c9e31_16L0ZJNf_729da3da1227d27aef322e450565a018242a027e.gif",
       "rankings": [
         {
@@ -21748,7 +21789,7 @@
     {
       "petName": "투투(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=516&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=516&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8ba16f47b2e8001402c6c312ea37a219_ZHX8u23T_a2394fadf4d86fd964b59726cf2e29bb15e4f535.gif",
       "rankings": [
         {
@@ -21789,7 +21830,7 @@
     {
       "petName": "투투(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=517&sst=wr_hit&sod=asc&sop=and&page=32",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=517&sst=wr_hit&sod=asc&sop=and&page=31",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/3f11fd55b38e184ce2a92c7e7976591b_lxKgmWty_7fb2067d06fd3b23b65a7c3069f1f40fef901b9d.webp",
       "rankings": [
         {
@@ -21830,7 +21871,7 @@
     {
       "petName": "티렉스",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=504&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=504&sst=wr_hit&sod=asc&sop=and&page=32",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/f4717620dba3438bbfe4d54d33b5f868_0bgHes63_6ecebecb4b54c311cc39de78c81a4b921fcd74b3.gif",
       "rankings": [
         {
@@ -21871,7 +21912,7 @@
     {
       "petName": "티렉스(환)",
       "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=906&sst=wr_hit&sod=asc&sop=and&page=6",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=906&sst=wr_hit&sod=asc&sop=and&page=7",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/74b49a09391977f64898750b02d9c633_SNfLDWsu_8872ecb04d03d99c02a644b6603664a6fd5e6f6a.webp",
       "rankings": [
         {
@@ -21912,7 +21953,7 @@
     {
       "petName": "파르곤",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=499&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=499&sst=wr_hit&sod=asc&sop=and&page=34",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/27674bcdc3aa42fa7b1f3823ed748903_nomtQ0Z7_9afb00e840089c33e3d7adfb0f09fb5bc615aff8.gif",
       "rankings": [
         {
@@ -22065,7 +22106,7 @@
     {
       "petName": "파베로스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=604&sst=wr_hit&sod=asc&sop=and&page=30",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=604&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/511880f6b4522fe766bfd3e86226a0a5_CSWAIk07_4a6ad321bc898b6e8e272d006ca333a5f74ddfc8.gif",
       "rankings": [
         {
@@ -22236,7 +22277,7 @@
     {
       "petName": "파피온",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=490&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=490&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d5c35d99578e28fa6731c0544692d717_4UwESq93_f1d38ea9fda68ff2a328056279b37fb7d8cf1d56.gif",
       "rankings": [
         {
@@ -22528,7 +22569,7 @@
         },
         {
           "rank": 3,
-          "nickname": "general90",
+          "nickname": "베지터",
           "level": 150,
           "atk": 347,
           "def": 228,
@@ -22541,7 +22582,7 @@
     },
     {
       "petName": "페르페",
-      "sub": "미선의 편지",
+      "sub": "획득불가",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=978&sst=wr_hit&sod=asc&sop=and&page=1",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_RC6os0Ph_e6ed9fcb593ea94fe816e1ad0770987a1339444b.webp",
       "rankings": []
@@ -22613,7 +22654,7 @@
         },
         {
           "rank": 2,
-          "nickname": "lingerie",
+          "nickname": "운둔고수",
           "level": 150,
           "atk": 367,
           "def": 175,
@@ -22679,7 +22720,7 @@
     {
       "petName": "펜릭스(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=779&sst=wr_hit&sod=asc&sop=and&page=14",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=779&sst=wr_hit&sod=asc&sop=and&page=13",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/1676c51ca26c60fab3ea89287195e4e8_jNwiuYSQ_2b64d2ddeaffb041f46928e89853cd2aaafe8264.gif",
       "rankings": [
         {
@@ -22884,7 +22925,7 @@
     {
       "petName": "포링",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=56&sst=wr_hit&sod=asc&sop=and&page=45",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=56&sst=wr_hit&sod=asc&sop=and&page=46",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_0Yq5dTWC_0eacd347815ea0028ba802dbe909b023884c7697.webp",
       "rankings": [
         {
@@ -23089,7 +23130,7 @@
     {
       "petName": "푸비토스",
       "sub": "C코스 랜덤 획득",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=102&sst=wr_hit&sod=asc&sop=and&page=44",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=102&sst=wr_hit&sod=asc&sop=and&page=45",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/f190cee7934ff85a0d24eb293d99a8c3_lrz0F8CK_845b3dff0fb71fdd5ab3521913b5136d1c2561c9.webp",
       "rankings": [
         {
@@ -23178,7 +23219,7 @@
     {
       "petName": "푸투투",
       "sub": "인어의 숲",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=983&sst=wr_hit&sod=asc&sop=and&page=2",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=983&sst=wr_hit&sod=asc&sop=and&page=1",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_yfw7HDuo_2558d7d551251f34489c2f9d3694d49c773d85c9.webp",
       "rankings": []
     },
@@ -23242,7 +23283,7 @@
         },
         {
           "rank": 2,
-          "nickname": "로제",
+          "nickname": "로즈",
           "level": 149,
           "atk": 265,
           "def": 188,
@@ -23267,7 +23308,7 @@
     {
       "petName": "푸푸(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=513&sst=wr_hit&sod=asc&sop=and&page=31",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=513&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d32ee886232a7988cefeac50e0c65e1b_ONC2F3I8_fdca4c518fc3ffd1ac3f714fc27e8df52700fb1e.webp",
       "rankings": [
         {
@@ -23450,22 +23491,11 @@
     {
       "petName": "풍마(변종)",
       "sub": "페트진",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=576&sst=wr_hit&sod=asc&sop=and&page=23",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=576&sst=wr_hit&sod=asc&sop=and&page=24",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/d3d717da0c96917ccbc224842f9c9e51_NlKrszxE_78f2fd4c15fbe780c3040c2d648dcc579b837087.gif",
       "rankings": [
         {
           "rank": 1,
-          "nickname": "야르",
-          "level": 148,
-          "atk": 336,
-          "def": 192,
-          "agi": 270,
-          "hp": 1657,
-          "combatPower": 1212.25,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 2,
           "nickname": "사토루",
           "level": 145,
           "atk": 331,
@@ -23476,14 +23506,25 @@
           "combatPowerType": "calculated"
         },
         {
-          "rank": 3,
-          "nickname": "치토스",
+          "rank": 2,
+          "nickname": "갓시즈",
           "level": 140,
-          "atk": 320,
-          "def": 183,
-          "agi": 258,
-          "hp": 1564,
-          "combatPower": 1152,
+          "atk": 310,
+          "def": 181,
+          "agi": 255,
+          "hp": 1558,
+          "combatPower": 1135.5,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
+          "nickname": "이천수",
+          "level": 127,
+          "atk": 289,
+          "def": 166,
+          "agi": 234,
+          "hp": 1423,
+          "combatPower": 1044.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -23491,7 +23532,7 @@
     {
       "petName": "풍마(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=558&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=558&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/be16574fd27b3bce53c23831752a65b1_oAUq7iP9_f20f8760356eeff0b56c16d80bd6edbafe8e7cfb.gif",
       "rankings": [
         {
@@ -23532,7 +23573,7 @@
     {
       "petName": "풍백",
       "sub": "풍백의 영혼석",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=614&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=614&sst=wr_hit&sod=asc&sop=and&page=29",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/c9b6dd6387291ed49b2cf4babebab3a7_6qWiDlHy_21f2e77bdce085e43a01ad0be24e39e53bdac48c.gif",
       "rankings": [
         {
@@ -23573,7 +23614,7 @@
     {
       "petName": "풍백(각)",
       "sub": "페트 각성",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=946&sst=wr_hit&sod=asc&sop=and&page=5",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=946&sst=wr_hit&sod=asc&sop=and&page=6",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/b9d50efcb2585e84b6778f03097dc609_G0mErk8x_cf1c3824e37fc7ea78489fc0a90e11c726c11d8d.webp",
       "rankings": [
         {
@@ -23711,7 +23752,7 @@
     {
       "petName": "풍운룡",
       "sub": "후원보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=633&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=633&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fed82543e430f0dfbf5c485f4c17a0ba_OouhCpDQ_0c13479cc56e58cb510d1897fcdd8f379be4b454.webp",
       "rankings": []
     },
@@ -23734,7 +23775,7 @@
         },
         {
           "rank": 2,
-          "nickname": "지드래곤",
+          "nickname": "벤틀리",
           "level": 150,
           "atk": 364,
           "def": 174,
@@ -23857,24 +23898,24 @@
         },
         {
           "rank": 2,
-          "nickname": "삐삐",
+          "nickname": "뷸렛350",
           "level": 140,
-          "atk": 326,
-          "def": 206,
-          "agi": 174,
-          "hp": 1546,
+          "atk": 325,
+          "def": 208,
+          "agi": 172,
+          "hp": 1550,
           "combatPower": 1092.5,
           "combatPowerType": "calculated"
         },
         {
           "rank": 3,
-          "nickname": "껌집사",
-          "level": 140,
-          "atk": 326,
-          "def": 207,
-          "agi": 173,
-          "hp": 1540,
-          "combatPower": 1091,
+          "nickname": "여닝2",
+          "level": 130,
+          "atk": 302,
+          "def": 192,
+          "agi": 161,
+          "hp": 1416,
+          "combatPower": 1009,
           "combatPowerType": "calculated"
         }
       ]
@@ -23950,13 +23991,13 @@
         },
         {
           "rank": 3,
-          "nickname": "Rose게이",
-          "level": 127,
-          "atk": 252,
+          "nickname": "꼬공",
+          "level": 125,
+          "atk": 262,
           "def": 257,
-          "agi": 83,
-          "hp": 1457,
-          "combatPower": 956.25,
+          "agi": 82,
+          "hp": 1479,
+          "combatPower": 970.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -24035,7 +24076,7 @@
     {
       "petName": "핑코",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=493&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=493&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/0cb760c31ef4e6021023c880393dd2aa_JOM8mBaK_a6c836d0f31cdde11e0b93ace3d31f3a7e5bd0be.gif",
       "rankings": [
         {
@@ -24076,7 +24117,7 @@
     {
       "petName": "하루마루",
       "sub": "재활용상점",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=502&sst=wr_hit&sod=asc&sop=and&page=33",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=502&sst=wr_hit&sod=asc&sop=and&page=34",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/8d09fbf3f064bc2c9d50668078c22537_oYSnhZwB_4b3a104516d47a99abbb320e16e0bfdb584122b3.gif",
       "rankings": [
         {
@@ -24281,7 +24322,7 @@
     {
       "petName": "한가름",
       "sub": "-",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=569&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=569&sst=wr_hit&sod=asc&sop=and&page=26",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/b04911c62cb4b9ac3e8241a04b89069f_gbwJ1xKY_8b81df5d055d2cc145d7bb3eb66b838ca3a2ef90.gif",
       "rankings": [
         {
@@ -24322,7 +24363,7 @@
     {
       "petName": "한가름(진)",
       "sub": "-",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=570&sst=wr_hit&sod=asc&sop=and&page=23",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=570&sst=wr_hit&sod=asc&sop=and&page=24",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/4d9e5a96524c2945b5f0c53911559626_PpARzZ8N_59b87e193f7d31d6ed815ed3a6fe8f5cea5f06fe.gif",
       "rankings": [
         {
@@ -24453,7 +24494,7 @@
     {
       "petName": "해빙룡",
       "sub": "1주년 이벤트 펫 - 맘쿠 특등상 (기간 제한)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=810&sst=wr_hit&sod=asc&sop=and&page=11",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=810&sst=wr_hit&sod=asc&sop=and&page=12",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/dcb0ca86198ee3bba8d3e213e3e86e79_O8ls74fN_bcf5abb2ce406616218e7fdda29eb8a29c29ca48.webp",
       "rankings": [
         {
@@ -24465,47 +24506,6 @@
           "agi": 271,
           "hp": 1634,
           "combatPower": 1231.5,
-          "combatPowerType": "calculated"
-        }
-      ]
-    },
-    {
-      "petName": "해빙룡(환)",
-      "sub": "페트 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=811&sst=wr_hit&sod=asc&sop=and&page=12",
-      "imageUrl": "https://www.hwansoo.top/data/file/pets/990657a3d525661d9664d1806a4a1669_Wr2NnRaE_1ca13c13f3ef5e617ab226683b32fa15578c405a.webp",
-      "rankings": [
-        {
-          "rank": 1,
-          "nickname": "쫌쫌따리",
-          "level": 150,
-          "atk": 373,
-          "def": 202,
-          "agi": 277,
-          "hp": 1721,
-          "combatPower": 1282.25,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 2,
-          "nickname": "운둔고수",
-          "level": 150,
-          "atk": 373,
-          "def": 200,
-          "agi": 277,
-          "hp": 1721,
-          "combatPower": 1280.25,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "빠삐코",
-          "level": 150,
-          "atk": 372,
-          "def": 200,
-          "agi": 278,
-          "hp": 1718,
-          "combatPower": 1279.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -24778,7 +24778,7 @@
     {
       "petName": "헤티소SD(환)",
       "sub": "헤티소SD환",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=642&sst=wr_hit&sod=asc&sop=and&page=24",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=642&sst=wr_hit&sod=asc&sop=and&page=23",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/de119d8f2a6960b83e8b42a005a36a06_dhDiaBk6_b6b318a2ef3c36d0254f1c3a7d7bb6f2dc275759.gif",
       "rankings": [
         {
@@ -24860,7 +24860,7 @@
     {
       "petName": "헤티아SD(환)",
       "sub": "헤티아SD 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=641&sst=wr_hit&sod=asc&sop=and&page=25",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=641&sst=wr_hit&sod=asc&sop=and&page=24",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/de119d8f2a6960b83e8b42a005a36a06_8792WJDO_bb034ddcfca23c7754dad42d7b2ff4374d9e5d1e.gif",
       "rankings": [
         {
@@ -24959,12 +24959,12 @@
         {
           "rank": 2,
           "nickname": "수에킷",
-          "level": 126,
-          "atk": 316,
-          "def": 194,
-          "agi": 175,
-          "hp": 1391,
-          "combatPower": 1032.75,
+          "level": 128,
+          "atk": 321,
+          "def": 197,
+          "agi": 178,
+          "hp": 1412,
+          "combatPower": 1049,
           "combatPowerType": "calculated"
         }
       ]
@@ -24978,12 +24978,12 @@
         {
           "rank": 1,
           "nickname": "민지",
-          "level": 125,
-          "atk": 271,
-          "def": 156,
-          "agi": 215,
-          "hp": 1402,
-          "combatPower": 992.5,
+          "level": 127,
+          "atk": 276,
+          "def": 158,
+          "agi": 219,
+          "hp": 1424,
+          "combatPower": 1009,
           "combatPowerType": "calculated"
         }
       ]
@@ -25015,13 +25015,24 @@
           "hp": 1701,
           "combatPower": 1233.25,
           "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
+          "nickname": "선율",
+          "level": 150,
+          "atk": 341,
+          "def": 195,
+          "agi": 273,
+          "hp": 1695,
+          "combatPower": 1232.75,
+          "combatPowerType": "calculated"
         }
       ]
     },
     {
       "petName": "현무",
       "sub": "현무의 영혼석 20개",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=828&sst=wr_hit&sod=asc&sop=and&page=9",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=828&sst=wr_hit&sod=asc&sop=and&page=10",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/c44edc37133d0fb442832906bf6ccbe7_8X90ep6l_5370e959b5ddf12197fdb4e77ac3954ef482ed31.webp",
       "rankings": [
         {
@@ -25622,13 +25633,13 @@
         },
         {
           "rank": 3,
-          "nickname": "잼잼",
-          "level": 131,
-          "atk": 317,
-          "def": 163,
-          "agi": 226,
-          "hp": 1415,
-          "combatPower": 1059.75,
+          "nickname": "Jasmine",
+          "level": 140,
+          "atk": 337,
+          "def": 168,
+          "agi": 249,
+          "hp": 1510,
+          "combatPower": 1131.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -25759,7 +25770,7 @@
     {
       "petName": "화마(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=560&sst=wr_hit&sod=asc&sop=and&page=27",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=560&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/2611118ced7875c0e26376e5e8c5bba6_lRQJkohy_2aed557dc0413dfea3799e57d2d61aea2c64b718.gif",
       "rankings": [
         {
@@ -25807,7 +25818,7 @@
     {
       "petName": "화복어(신)",
       "sub": "화복어 변신",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=879&sst=wr_hit&sod=asc&sop=and&page=7",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=879&sst=wr_hit&sod=asc&sop=and&page=8",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a6c2104f518c7b9b919f5139e51e20d2_lVSsg4fr_3d19dbba7f3406d048b23595507e228648e443b4.webp",
       "rankings": []
     },
@@ -25937,7 +25948,7 @@
     {
       "petName": "화이트링",
       "sub": "필드 포획",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=182&sst=wr_hit&sod=asc&sop=and&page=40",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=182&sst=wr_hit&sod=asc&sop=and&page=41",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a4a45ec32ed57a468a30a424b4139c5f_X3YuM4tZ_158b9bc5c4085157c435ba4923245b4cf97b02a7.gif",
       "rankings": [
         {
@@ -25978,7 +25989,7 @@
     {
       "petName": "환생얼룩우리",
       "sub": "환생보상",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=608&sst=wr_hit&sod=asc&sop=and&page=26",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=608&sst=wr_hit&sod=asc&sop=and&page=28",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/04fb709020128997b2b36221e8fca3ce_R049QBI6_babf0ba2e59a41e91c5407ca80b9c0e226ce586c.gif",
       "rankings": [
         {
@@ -26182,7 +26193,7 @@
     },
     {
       "petName": "후치무노",
-      "sub": "필드포획",
+      "sub": "획득불가",
       "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=961&sst=wr_hit&sod=asc&sop=and&page=2",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/20b26295bc47855cae96d050f4024718_DsVutBLU_3a7aad9fc7c84bf1aa93ceed72cf9913d92dfe6d.webp",
       "rankings": [
@@ -26224,7 +26235,7 @@
     {
       "petName": "휴보",
       "sub": "황금색 페트(카난)",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=66&sst=wr_hit&sod=asc&sop=and&page=42",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=66&sst=wr_hit&sod=asc&sop=and&page=43",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_GLY08Hbk_c928bb5ac9d49d4f9883ed8f7f333cda0e3d12ec.webp",
       "rankings": [
         {
@@ -26395,7 +26406,7 @@
     {
       "petName": "흑룡(환)",
       "sub": "페트환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=656&sst=wr_hit&sod=asc&sop=and&page=29",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=656&sst=wr_hit&sod=asc&sop=and&page=27",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/c53ea4a96de0bff73b1a6c1f9ba8b36f_6YMghIGy_3b4805b82e85d7604b7cc843a9259a08b3d37c2d.gif",
       "rankings": [
         {
@@ -26545,13 +26556,13 @@
         },
         {
           "rank": 3,
-          "nickname": "순정",
+          "nickname": "ㅁㅏ초",
           "level": 120,
-          "atk": 280,
-          "def": 124,
-          "agi": 190,
-          "hp": 1180,
-          "combatPower": 889,
+          "atk": 289,
+          "def": 130,
+          "agi": 205,
+          "hp": 1213,
+          "combatPower": 927.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -26648,7 +26659,7 @@
     {
       "petName": "흑풍",
       "sub": "맘모스쿠폰",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=620&sst=wr_hit&sod=asc&sop=and&page=24",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=620&sst=wr_hit&sod=asc&sop=and&page=25",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/fc684159652a3e18e6be68661c838ba2_lg7an5By_a85655577191b0a86897bc56207ea884785f188b.gif",
       "rankings": [
         {
@@ -26694,7 +26705,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "연재아빠",
+          "nickname": "Death",
           "level": 150,
           "atk": 370,
           "def": 195,
@@ -26942,7 +26953,7 @@
     {
       "petName": "SD언딘(진)",
       "sub": "페트진화",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=707&sst=wr_hit&sod=asc&sop=and&page=18",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=707&sst=wr_hit&sod=asc&sop=and&page=19",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/a73ac1e8b1d3a49dfc44c5c95fd4823a_T3ZRpVEk_49718f8dcfff082d60f114284729fc805edd0704.webp",
       "rankings": [
         {
@@ -26983,7 +26994,7 @@
     {
       "petName": "SD언딘(환)",
       "sub": "SD언딘 환생",
-      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=683&sst=wr_hit&sod=asc&sop=and&page=19",
+      "source": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=683&sst=wr_hit&sod=asc&sop=and&page=20",
       "imageUrl": "https://www.hwansoo.top/data/file/pets/e45b821fe2bb4bbffd7fc392c30afa3f_oP2BnqIU_4e366399489ce9d2f0cd8427578b2fa06e74aa11.gif",
       "rankings": []
     }
