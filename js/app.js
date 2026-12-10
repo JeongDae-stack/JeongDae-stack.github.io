@@ -367,11 +367,29 @@ try {
         return [];
     }
 
-    function getPetBaseByName(petName) {
-        return petData.find(p => p.name === petName) ||
-               petData.find(p => safeText(p.name) === safeText(petName)) ||
-               petData.find(p => safeText(p.name).includes(safeText(petName))) ||
-               null;
+    function getPetSourceKey(source) {
+        try {
+            const url = new URL(source);
+            const board = url.searchParams.get('bo_table');
+            const postId = url.searchParams.get('wr_id');
+            if (!board || !postId) return null;
+            return `${url.origin}${url.pathname}?bo_table=${board}&wr_id=${postId}`;
+        } catch {
+            return null;
+        }
+    }
+
+    function getPetBaseForRanking(petRank) {
+        const sourceKey = getPetSourceKey(petRank.source);
+        if (sourceKey) {
+            const sourceMatch = petData.find(p => getPetSourceKey(p.source) === sourceKey);
+            if (sourceMatch) return sourceMatch;
+        }
+
+        const nameMatches = petData.filter(p => safeText(p.name) === safeText(petRank.petName));
+        if (nameMatches.length === 1) return nameMatches[0];
+        const subMatches = nameMatches.filter(p => safeText(p.sub) === safeText(petRank.sub));
+        return subMatches.length === 1 ? subMatches[0] : null;
     }
 
     function getRankingMetricLabel(metric) {
@@ -477,7 +495,7 @@ try {
             <div class="value-with-diff">
                 <span class="value-main">${escapeHtml(currentValue)}</span>
                 <span class="value-diff ${getDiffClass(diffValue)}">${escapeHtml(formatSigned(diffValue))}</span>
-                <span class="s-base">S ${escapeHtml(sValue)}</span>
+                <span class="s-base">기준 ${escapeHtml(sValue)}</span>
             </div>
         `;
     }
@@ -497,7 +515,7 @@ try {
     	        <div class="mobile-rank-stat-label">${escapeHtml(label)}</div>
     	        <div class="mobile-rank-current">${escapeHtml(currentValue)}</div>
     	        <span class="value-diff ${getDiffClass(diffValue)}">${escapeHtml(formatSigned(diffValue))}</span>
-    	        <div class="mobile-rank-sbase">S ${escapeHtml(sValue)}</div>
+                <div class="mobile-rank-sbase">기준 ${escapeHtml(sValue)}</div>
     	    </div>
    	 `;
 	}	
@@ -949,13 +967,14 @@ try {
             <div class="rank-summary">
                 <strong>펫 랭킹 검색 결과</strong><br>
                 검색된 페트: ${matchedPets.length}개 · 검색된 랭킹 기록: ${totalRowsBeforeLimit}개 · 정렬 기준: ${escapeHtml(metricLabel)}<br>
-                S기준: <strong>Math.floor(초기치 + 성장률 × (Lv - 1))</strong><br>
+                도감 기준 예상 능력치: <strong>초기치 + 성장률 × (레벨 − 1)</strong>의 소수점 버림<br>
+                ± 표시는 현재 능력치에서 예상 능력치를 뺀 값입니다. 공개된 도감 수치의 정밀도에 따라 오차가 있을 수 있습니다.<br>
                 전투력 계산식: <strong>공격력 + 방어력 + 순발력 + (내구력 / 4)</strong>
             </div>
         `;
 
         matchedPets.forEach(petRank => {
-            const basePet = getPetBaseByName(petRank.petName);
+            const basePet = getPetBaseForRanking(petRank);
             const displayPet = {
                 name: petRank.petName,
                 petName: petRank.petName,
