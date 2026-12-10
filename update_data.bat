@@ -84,9 +84,10 @@ if errorlevel 1 (
     exit /b 1
 )
 
+node tools\write_pet_metadata.js
+
 if errorlevel 1 (
-    echo.
-    echo [ERROR] 페트 데이터 갱신 실패
+    echo [ERROR] 페트 갱신 시각 기록 실패
     pause
     exit /b 1
 )
@@ -134,13 +135,13 @@ dir data
 echo.
 :publish
 echo [Git] 변경 파일 확인 중...
-git add -- data\pets.json data\items.json
+git add -- data\pets.json data\pets_metadata.json data\items.json
 if errorlevel 1 goto git_failed
 
-git diff --cached --quiet HEAD -- data\pets.json data\items.json
+git diff --cached --quiet HEAD -- data\pets.json data\pets_metadata.json data\items.json
 if errorlevel 2 goto git_failed
 if errorlevel 1 (
-    git commit --only -m "Update pet and item data" -- data\pets.json data\items.json
+    git commit --only -m "Update pet and item data" -- data\pets.json data\pets_metadata.json data\items.json
     if errorlevel 1 goto git_failed
 )
 

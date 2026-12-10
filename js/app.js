@@ -13,6 +13,21 @@ let ridingInfoData = {
 
     let radontaGuideData = [];
 
+    function showDataUpdatedAt(elementId, value) {
+        const element = document.getElementById(elementId);
+        const generatedAt = new Date(value ?? "");
+        element.textContent = "확인할 수 없음";
+        element.removeAttribute("datetime");
+        if (!Number.isNaN(generatedAt.getTime())) {
+            element.dateTime = generatedAt.toISOString();
+            element.textContent = new Intl.DateTimeFormat("ko-KR", {
+                dateStyle: "medium",
+                timeStyle: "short",
+                timeZone: "Asia/Seoul"
+            }).format(generatedAt) + " (한국시간)";
+        }
+    }
+
     async function loadData() {
         const area = document.getElementById('resultArea');
 
@@ -23,9 +38,19 @@ let ridingInfoData = {
                 </div>
             `;
 
-            const petResponse = await fetch("./data/pets.json");
+            const petResponse = await fetch("./data/pets.json", { cache: "no-store" });
             petData = await petResponse.json();
             console.log("페트 데이터 로딩 완료:", petData.length);
+
+            try {
+                const metadataResponse = await fetch("./data/pets_metadata.json", { cache: "no-store" });
+                if (!metadataResponse.ok) throw new Error("HTTP " + metadataResponse.status);
+                const metadata = await metadataResponse.json();
+                showDataUpdatedAt("petUpdatedAt", metadata.generatedAt);
+            } catch (metadataError) {
+                console.warn("페트 갱신 시각 로딩 실패:", metadataError);
+                showDataUpdatedAt("petUpdatedAt", null);
+            }
 
             try {
                 const itemResponse = await fetch("./data/items.json");
@@ -49,17 +74,7 @@ let ridingInfoData = {
                 };
             }
 
-            const rankUpdatedAt = document.getElementById("rankUpdatedAt");
-            const generatedAt = new Date(petRankingData?.summary?.generatedAt ?? "");
-            rankUpdatedAt.textContent = "확인할 수 없음";
-            if (!Number.isNaN(generatedAt.getTime())) {
-                rankUpdatedAt.dateTime = generatedAt.toISOString();
-                rankUpdatedAt.textContent = new Intl.DateTimeFormat("ko-KR", {
-                    dateStyle: "medium",
-                    timeStyle: "short",
-                    timeZone: "Asia/Seoul"
-                }).format(generatedAt) + " (한국시간)";
-            }
+            showDataUpdatedAt("rankUpdatedAt", petRankingData?.summary?.generatedAt);
 
 
             try {
@@ -96,6 +111,8 @@ try {
                 </div>
             `;
         } catch (error) {
+            showDataUpdatedAt("petUpdatedAt", null);
+            showDataUpdatedAt("rankUpdatedAt", null);
             console.error("데이터 로딩 실패:", error);
 
             area.innerHTML = `

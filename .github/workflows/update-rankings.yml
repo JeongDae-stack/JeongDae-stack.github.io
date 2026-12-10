@@ -85,6 +85,7 @@ jobs:
           node -e 'if (require("./data/pets.json").length < 500) throw new Error("Incomplete pet list")'
           node tools/fill_missing_pet_images.js
           node -e 'if (require("./data/pets.json").filter(p => p.imageUrl).length < 500) throw new Error("Incomplete pet images")'
+          node tools/write_pet_metadata.js
           status="$(curl -sS --retry 2 --max-time 60 -w '%{http_code}' -o data/right_items_raw.json 'https://raw.githubusercontent.com/flowerjunho/stoneage-light/main/src/data/right_items.json')"
           case "$status" in
             200) node tools/convert_items.js ;;
@@ -94,7 +95,7 @@ jobs:
           echo "$latest" > data/last_patch_note.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/pets.json data/items.json data/last_patch_note.txt
+          git add -- data/pets.json data/pets_metadata.json data/items.json data/last_patch_note.txt
           git commit -m "Update data for patch note $latest"
           git push origin HEAD:main
           echo 'updated=true' >> "$GITHUB_OUTPUT"
