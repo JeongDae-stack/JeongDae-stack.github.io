@@ -4,41 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>스톤에이지 통합 도감</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style.css?v=20261210">
 </head>
 
 <body>
 <div class="container">
+	<header class="site-header">
+	    <a class="site-brand" href="./">
+	        <span class="brand-mark" aria-hidden="true">🐾</span>
+	        <h1>스톤에이지 <span>통합 도감</span></h1>
+	    </a>
+	    <div class="top-actions">
+	        <button type="button" class="top-action-btn share-btn" onclick="shareSite()">링크 공유</button>
+	        <button type="button" class="top-action-btn refresh-btn" onclick="refreshSite()">새로고침</button>
+	    </div>
+	</header>
 	<picture class="main-banner">
-	    <source media="(max-width: 768px)" srcset="./images/banner/main_banner_mobile.png">
 	    <img src="./images/banner/main_banner_pc.png" alt="StoneAge Database banner">
 	</picture>
 
-	<div class="top-actions">
-	    <button type="button" class="top-action-btn share-btn" onclick="shareSite()">🔗 링크 공유</button>
-	    <button type="button" class="top-action-btn refresh-btn" onclick="refreshSite()">🔄 새로고침</button>
-	</div>
-
-    <details class="shared-memo" open>
-        <summary>공용 메모</summary>
-        <label for="memo-text" class="memo-label">누구나 수정하고 지울 수 있어요.</label>
-        <textarea id="memo-text" rows="3" maxlength="2000" disabled></textarea>
-        <button id="memo-save" type="button" disabled>저장</button>
-        <button id="memo-reload" type="button" hidden>최신 메모 불러오기</button>
-        <span id="memo-status" role="status"></span>
-    </details>
-
-    <div class="nav-tabs">
-        <button id="petBtn" class="nav-btn active-pet" onclick="switchTab('pet')">🐾 페트 검색</button>
-        <button id="itemBtn" class="nav-btn" onclick="switchTab('item')">⚔️ 아이템 검색</button>
-        <button id="rankBtn" class="nav-btn" onclick="switchTab('rank')">🏆 펫 랭킹</button>
-        <button id="radontaBtn" class="nav-btn" onclick="switchTab('radonta')">🗼 라돈타 공략</button>
-        <button id="ridingBtn" class="nav-btn" onclick="switchTab('riding')">🦖 탑승펫 안내</button>
-        <button id="commentsBtn" class="nav-btn" onclick="switchTab('comments')">💬 댓글</button>
-        <button id="tipsBtn" class="nav-btn" onclick="switchTab('tips')">💡 유저 팁</button>
-    </div>
+    <nav class="nav-tabs" aria-label="도감 메뉴">
+        <button id="petBtn" class="nav-btn active-pet" onclick="switchTab('pet')">페트 검색</button>
+        <button id="itemBtn" class="nav-btn" onclick="switchTab('item')">아이템 검색</button>
+        <button id="rankBtn" class="nav-btn" onclick="switchTab('rank')">펫 랭킹</button>
+        <button id="radontaBtn" class="nav-btn" onclick="switchTab('radonta')">라돈타 공략</button>
+        <button id="ridingBtn" class="nav-btn" onclick="switchTab('riding')">탑승펫 안내</button>
+        <button id="commentsBtn" class="nav-btn" onclick="switchTab('comments')">댓글</button>
+        <button id="tipsBtn" class="nav-btn" onclick="switchTab('tips')">유저 팁</button>
+    </nav>
 
     <div id="petSearchPanel" class="search-panel">
+        <h2 class="panel-title">페트 검색</h2>
         <div class="search-row row-3">
             <div class="search-group">
                 <label>페트 네임 1</label>
@@ -113,6 +109,7 @@
     </div>
 
     <div id="itemSearchPanel" class="search-panel" style="display:none;">
+        <h2 class="panel-title">아이템 검색</h2>
         <div class="search-row row-1">
             <div class="search-group">
                 <label>아이템 이름</label>
@@ -147,6 +144,7 @@
     </div>
 
     <div id="rankSearchPanel" class="search-panel" style="display:none;">
+        <h2 class="panel-title">펫 랭킹</h2>
         <p class="rank-update">최종 랭킹 갱신 <time id="rankUpdatedAt">확인 중</time></p>
         <div class="search-row row-4">
             <div class="search-group">
@@ -185,6 +183,7 @@
     </div>
 
     <div id="radontaSearchPanel" class="search-panel" style="display:none;">
+        <h2 class="panel-title">라돈타 공략</h2>
         <div class="search-row row-4">
             <div class="search-group">
                 <label>층 검색</label>
@@ -221,6 +220,7 @@
     </div>
 
 <div id="ridingSearchPanel" class="search-panel" style="display:none;">
+    <h2 class="panel-title">탑승펫 안내</h2>
     <div class="search-row row-4">
         <div class="search-group">
             <label>캐릭터 이름</label>
@@ -252,11 +252,12 @@
 
     <div class="search-actions">
         <button class="btn-reset" onclick="resetSearch()">초기화</button>
-        <button class="btn-search" onclick="doSearch()" style="background:#14b8a6">탑승펫 보기</button>
+        <button class="btn-search" onclick="doSearch()" style="background:var(--riding-color)">탑승펫 보기</button>
     </div>
 </div>
 
     <section id="commentsPanel" hidden>
+        <h2 class="panel-title">댓글</h2>
         <form id="commentForm" class="comment-form">
             <label>닉네임 <input name="nickname" maxlength="30" required></label>
             <label>댓글 <textarea name="body" rows="3" maxlength="1000" required></textarea></label>
@@ -287,8 +288,7 @@
     <div id="resultArea"></div>
 </div>
 
-<script src="./js/app.js" defer></script>
-<script src="./js/shared-memo.js" defer></script>
+<script src="./js/app.js?v=20261210" defer></script>
 <script src="./js/comments.js" defer></script>
 </body>
 </html>

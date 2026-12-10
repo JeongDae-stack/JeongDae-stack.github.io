@@ -792,7 +792,7 @@ try {
             ].filter(Boolean).join(' · ');
 
             area.innerHTML += `
-                <div class="card" style="border-left: 5px solid var(--primary)">
+                <div class="card" style="border-left: 3px solid var(--primary)">
                     <div class="total-badge">${escapeHtml(p.total ?? '-')}</div>
 
                     <div class="card-head">
@@ -828,10 +828,10 @@ try {
 
                         <div class="stat-row-label">👶 초기치</div>
                         <div class="stat-grid">
-                            <div class="stat-val"><span class="stat-label">공</span><span class="stat-num" style="color:#fbbf24">${escapeHtml(p.init?.atk ?? '-')}</span></div>
-                            <div class="stat-val"><span class="stat-label">방</span><span class="stat-num" style="color:#fbbf24">${escapeHtml(p.init?.def ?? '-')}</span></div>
-                            <div class="stat-val"><span class="stat-label">순</span><span class="stat-num" style="color:#fbbf24">${escapeHtml(p.init?.agi ?? '-')}</span></div>
-                            <div class="stat-val"><span class="stat-label">체</span><span class="stat-num" style="color:#fbbf24">${escapeHtml(p.init?.hp ?? '-')}</span></div>
+                            <div class="stat-val"><span class="stat-label">공</span><span class="stat-num" style="color:var(--warm)">${escapeHtml(p.init?.atk ?? '-')}</span></div>
+                            <div class="stat-val"><span class="stat-label">방</span><span class="stat-num" style="color:var(--warm)">${escapeHtml(p.init?.def ?? '-')}</span></div>
+                            <div class="stat-val"><span class="stat-label">순</span><span class="stat-num" style="color:var(--warm)">${escapeHtml(p.init?.agi ?? '-')}</span></div>
+                            <div class="stat-val"><span class="stat-label">체</span><span class="stat-num" style="color:var(--warm)">${escapeHtml(p.init?.hp ?? '-')}</span></div>
                         </div>
                     </div>
 
@@ -879,7 +879,7 @@ try {
             }
 
             area.innerHTML += `
-                <div class="card" style="border-left: 5px solid var(--item-color)">
+                <div class="card" style="border-left: 3px solid var(--item-color)">
                     <div style="font-size:0.7rem; color:var(--item-color); font-weight:bold; margin-bottom:8px;">
                         ${escapeHtml(type)}
                     </div>
@@ -1174,7 +1174,7 @@ const mobileCard = renderMobileRankCard(row, displayRank, comparison);
 	        <strong style="color:var(--radonta-color);">라돈타 공략</strong><br>
 	        검색 결과: ${filtered.length}개 · 층/셋/키워드로 필터링할 수 있습니다.<br><br>
 
-        	<div style="color:#ffffff; font-weight:bold; line-height:1.8;">
+            <div style="color:var(--text-main); font-weight:bold; line-height:1.8;">
 	        	2순 : 1완 수호 담당<br>
 	        	3순 : 2완 수호 담당<br>
 	        	1순 우대타임에 2순은 서브힐, 3순은 주유
@@ -1386,8 +1386,8 @@ function renderRidingInfo() {
     const totalPetRefs = characters.reduce((sum, item) => sum + item.displayPets.length, 0);
 
     area.innerHTML += `
-        <div class="rank-summary" style="border-color:#14b8a6;">
-            <strong style="color:#14b8a6;">탑승펫 안내</strong><br>
+        <div class="rank-summary" style="border-color:var(--riding-color);">
+            <strong style="color:var(--riding-color);">탑승펫 안내</strong><br>
             검색된 캐릭터: ${characters.length}명 · 표시된 탑승펫: ${totalPetRefs}개<br>
             펫 이미지는 기존 pets.json의 imageUrl을 기준으로 표시합니다.
         </div>
