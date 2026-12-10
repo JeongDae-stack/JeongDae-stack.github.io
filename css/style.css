@@ -175,7 +175,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
     font-weight: 750;
 }
 
-.search-panel, #commentsPanel, #tipsPanel {
+.search-panel, #commentsPanel, #tipsPanel, #noticesPanel {
     padding: 28px 30px;
     margin-bottom: 24px;
     border: 1px solid var(--border);
@@ -685,6 +685,96 @@ button.source-link {
 input[type="file"] { font-size: 12px; }
 input[type="file"]::file-selector-button { margin-right: 12px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 5px; background: white; color: var(--primary); cursor: pointer; }
 
+#noticeStatus {
+    color: var(--text-sub);
+    font-size: 13px;
+}
+
+.notice-card {
+    border-top: 1px solid var(--border);
+}
+
+.notice-summary {
+    padding: 20px 0;
+    color: var(--text-main);
+    cursor: pointer;
+    line-height: 1.7;
+}
+
+.notice-summary:hover {
+    color: var(--primary);
+}
+
+.notice-title {
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.notice-date {
+    display: block;
+    margin: 6px 0 0 19px;
+    color: var(--text-sub);
+    font-size: 12px;
+}
+
+.notice-source {
+    margin: 0 0 20px;
+}
+
+.notice-body {
+    display: flow-root;
+    padding-bottom: 24px;
+    color: var(--text-main);
+    font-size: 14px;
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+}
+
+.notice-body img {
+    max-width: 100% !important;
+    height: auto !important;
+    vertical-align: middle;
+}
+
+.notice-body iframe, .notice-body video {
+    display: block;
+    max-width: 100% !important;
+    margin: 16px 0;
+    border: 0;
+}
+
+.notice-body iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.notice-body video {
+    width: 100%;
+    height: auto;
+}
+
+.notice-body table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+}
+
+.notice-body th, .notice-body td {
+    padding: 8px;
+    border: 1px solid var(--border);
+}
+
+.notice-body pre {
+    white-space: pre-wrap;
+}
+
+.notice-body a {
+    color: var(--primary);
+    text-underline-offset: 3px;
+}
+
 @media (max-width: 768px) {
     body { padding: 0 16px 40px; }
     .site-header { min-height: 76px; gap: 8px; }
@@ -698,7 +788,7 @@ input[type="file"]::file-selector-button { margin-right: 12px; padding: 6px 10px
     .main-banner img { max-height: 210px; object-position: center; }
     .nav-tabs { flex-wrap: wrap; overflow: visible; margin: 18px 0; padding-bottom: 10px; gap: 4px; }
     .nav-btn { flex: 1 0 calc(25% - 4px); padding: 9px 5px; font-size: 12px; }
-    .search-panel, #commentsPanel, #tipsPanel { padding: 22px 18px; border-radius: 12px; margin-bottom: 18px; }
+    .search-panel, #commentsPanel, #tipsPanel, #noticesPanel { padding: 22px 18px; border-radius: 12px; margin-bottom: 18px; }
     .panel-title, .tip-toolbar h2 { font-size: 20px; }
     .search-row { gap: 12px; margin-bottom: 16px; padding-bottom: 16px; }
     .row-3, .row-4, .row-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }

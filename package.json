@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/JeongDae-stack/JeongDae-stack.github.io#readme",
   "dependencies": {
-    "puppeteer": "^24.42.0"
+    "puppeteer": "^24.42.0",
+    "sanitize-html": "^2.18.2"
   }
 }

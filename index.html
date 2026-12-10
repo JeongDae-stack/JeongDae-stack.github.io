@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>스톤에이지 통합 도감</title>
-    <link rel="stylesheet" href="./css/style.css?v=20261210">
+    <link rel="stylesheet" href="./css/style.css?v=20261210-notices">
 </head>
 
 <body>
@@ -31,6 +31,7 @@
         <button id="ridingBtn" class="nav-btn" onclick="switchTab('riding')">탑승펫 안내</button>
         <button id="commentsBtn" class="nav-btn" onclick="switchTab('comments')">댓글</button>
         <button id="tipsBtn" class="nav-btn" onclick="switchTab('tips')">유저 팁</button>
+        <button id="noticesBtn" class="nav-btn" onclick="switchTab('notices')">공지사항</button>
     </nav>
 
     <div id="petSearchPanel" class="search-panel">
@@ -286,10 +287,17 @@
         <div id="tipList"></div>
         <button id="tipMore" hidden>게시글 더 보기</button>
     </section>
+    <section id="noticesPanel" hidden>
+        <h2 class="panel-title">공지사항</h2>
+        <p id="noticeStatus" role="status"></p>
+        <button id="noticeRetry" type="button" hidden>다시 불러오기</button>
+        <div id="noticeList"></div>
+    </section>
     <div id="resultArea"></div>
 </div>
 
-<script src="./js/app.js?v=20261210-pet-time" defer></script>
+<script src="./js/app.js?v=20261210-notices" defer></script>
 <script src="./js/comments.js" defer></script>
+<script src="./js/notices.js?v=20261210-notices" defer></script>
 </body>
 </html>

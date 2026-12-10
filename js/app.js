@@ -184,6 +184,9 @@ try {
         document.getElementById('tipsPanel').hidden = tab !== 'tips';
         document.getElementById('tipsBtn').className = tab === 'tips' ? 'nav-btn active-pet' : 'nav-btn';
         if (tab === 'tips') document.dispatchEvent(new Event('tips:open'));
+        document.getElementById('noticesPanel').hidden = tab !== 'notices';
+        document.getElementById('noticesBtn').className = tab === 'notices' ? 'nav-btn active-pet' : 'nav-btn';
+        if (tab === 'notices') document.dispatchEvent(new Event('notices:open'));
 
         document.getElementById('petSearchPanel').style.display = tab === 'pet' ? 'block' : 'none';
         document.getElementById('itemSearchPanel').style.display = tab === 'item' ? 'block' : 'none';
