@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generatedAt": "2026-12-22T08:56:17.270Z",
+    "generatedAt": "2026-12-22T20:40:22.138Z",
     "petCount": 751,
     "petsWithRanking": 690,
-    "totalRankingRows": 1980,
+    "totalRankingRows": 1981,
     "combatPowerFormula": "atk + def + agi + (hp / 4)"
   },
   "pets": [
@@ -365,7 +365,7 @@
         },
         {
           "rank": 3,
-          "nickname": "후계자",
+          "nickname": "레이드",
           "level": 140,
           "atk": 306,
           "def": 197,
@@ -585,7 +585,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "정",
+          "nickname": "Jasmine",
           "level": 150,
           "atk": 345,
           "def": 244,
@@ -954,7 +954,7 @@
         },
         {
           "rank": 3,
-          "nickname": "Cinderella",
+          "nickname": "헥터",
           "level": 140,
           "atk": 290,
           "def": 236,
@@ -1077,7 +1077,7 @@
         },
         {
           "rank": 3,
-          "nickname": "씅지",
+          "nickname": "씅운",
           "level": 150,
           "atk": 336,
           "def": 203,
@@ -1467,13 +1467,13 @@
         },
         {
           "rank": 3,
-          "nickname": "뽀리꾼",
+          "nickname": "람썬",
           "level": 131,
-          "atk": 305,
-          "def": 212,
+          "atk": 307,
+          "def": 214,
           "agi": 162,
-          "hp": 1414,
-          "combatPower": 1032.5,
+          "hp": 1423,
+          "combatPower": 1038.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -1631,7 +1631,7 @@
         },
         {
           "rank": 3,
-          "nickname": "얼룩말",
+          "nickname": "진야",
           "level": 150,
           "atk": 361,
           "def": 196,
@@ -2406,7 +2406,7 @@
         },
         {
           "rank": 2,
-          "nickname": "씹게이",
+          "nickname": "쌉게이",
           "level": 150,
           "atk": 381,
           "def": 321,
@@ -2680,23 +2680,23 @@
         {
           "rank": 1,
           "nickname": "김덕배",
-          "level": 127,
-          "atk": 275,
-          "def": 240,
-          "agi": 163,
-          "hp": 1414,
-          "combatPower": 1031.5,
+          "level": 128,
+          "atk": 277,
+          "def": 242,
+          "agi": 164,
+          "hp": 1425,
+          "combatPower": 1039.25,
           "combatPowerType": "calculated"
         },
         {
           "rank": 2,
           "nickname": "존멋한소년",
-          "level": 124,
-          "atk": 267,
-          "def": 234,
-          "agi": 159,
-          "hp": 1379,
-          "combatPower": 1004.75,
+          "level": 125,
+          "atk": 269,
+          "def": 236,
+          "agi": 160,
+          "hp": 1390,
+          "combatPower": 1012.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -2731,13 +2731,13 @@
         },
         {
           "rank": 3,
-          "nickname": "윌리스",
+          "nickname": "희래래",
           "level": 148,
-          "atk": 358,
-          "def": 229,
-          "agi": 201,
-          "hp": 1701,
-          "combatPower": 1213.25,
+          "atk": 360,
+          "def": 230,
+          "agi": 198,
+          "hp": 1703,
+          "combatPower": 1213.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -3417,12 +3417,12 @@
         {
           "rank": 1,
           "nickname": "류하",
-          "level": 143,
-          "atk": 344,
-          "def": 205,
-          "agi": 256,
-          "hp": 1468,
-          "combatPower": 1172,
+          "level": 144,
+          "atk": 346,
+          "def": 207,
+          "agi": 257,
+          "hp": 1479,
+          "combatPower": 1179.75,
           "combatPowerType": "calculated"
         },
         {
@@ -3439,12 +3439,12 @@
         {
           "rank": 3,
           "nickname": "Res",
-          "level": 133,
-          "atk": 322,
-          "def": 191,
-          "agi": 238,
-          "hp": 1368,
-          "combatPower": 1093,
+          "level": 135,
+          "atk": 326,
+          "def": 194,
+          "agi": 241,
+          "hp": 1388,
+          "combatPower": 1108,
           "combatPowerType": "calculated"
         }
       ]
@@ -4256,23 +4256,23 @@
         {
           "rank": 1,
           "nickname": "나폴레옹",
-          "level": 149,
-          "atk": 380,
-          "def": 228,
-          "agi": 200,
-          "hp": 1533,
-          "combatPower": 1191.25,
+          "level": 150,
+          "atk": 382,
+          "def": 230,
+          "agi": 202,
+          "hp": 1543,
+          "combatPower": 1199.75,
           "combatPowerType": "calculated"
         },
         {
           "rank": 2,
           "nickname": "맥아더",
-          "level": 145,
-          "atk": 371,
-          "def": 222,
-          "agi": 197,
-          "hp": 1497,
-          "combatPower": 1164.25,
+          "level": 147,
+          "atk": 375,
+          "def": 225,
+          "agi": 199,
+          "hp": 1516,
+          "combatPower": 1178,
           "combatPowerType": "calculated"
         }
       ]
@@ -4408,7 +4408,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "또르",
+          "nickname": "나율",
           "level": 140,
           "atk": 286,
           "def": 203,
@@ -5675,6 +5675,17 @@
         },
         {
           "rank": 2,
+          "nickname": "천지호",
+          "level": 150,
+          "atk": 371,
+          "def": 217,
+          "agi": 231,
+          "hp": 1655,
+          "combatPower": 1232.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "무키베츠",
           "level": 150,
           "atk": 369,
@@ -5682,17 +5693,6 @@
           "agi": 231,
           "hp": 1655,
           "combatPower": 1230.75,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "프로틴괴물",
-          "level": 150,
-          "atk": 368,
-          "def": 217,
-          "agi": 231,
-          "hp": 1658,
-          "combatPower": 1230.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -6003,13 +6003,24 @@
         },
         {
           "rank": 2,
+          "nickname": "포로",
+          "level": 124,
+          "atk": 299,
+          "def": 161,
+          "agi": 205,
+          "hp": 1276,
+          "combatPower": 984,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "Reaper",
-          "level": 121,
-          "atk": 294,
-          "def": 157,
-          "agi": 200,
-          "hp": 1242,
-          "combatPower": 961.5,
+          "level": 122,
+          "atk": 296,
+          "def": 158,
+          "agi": 202,
+          "hp": 1252,
+          "combatPower": 969,
           "combatPowerType": "calculated"
         }
       ]
@@ -6328,17 +6339,17 @@
         {
           "rank": 2,
           "nickname": "제이메르",
-          "level": 128,
-          "atk": 231,
-          "def": 254,
-          "agi": 98,
-          "hp": 1548,
-          "combatPower": 970,
+          "level": 129,
+          "atk": 233,
+          "def": 256,
+          "agi": 99,
+          "hp": 1559,
+          "combatPower": 977.75,
           "combatPowerType": "calculated"
         },
         {
           "rank": 3,
-          "nickname": "풍요",
+          "nickname": "백시하",
           "level": 124,
           "atk": 222,
           "def": 245,
@@ -6898,13 +6909,13 @@
         },
         {
           "rank": 3,
-          "nickname": "장익훈",
-          "level": 121,
-          "atk": 271,
-          "def": 310,
-          "agi": 55,
-          "hp": 1294,
-          "combatPower": 959.5,
+          "nickname": "헉스",
+          "level": 124,
+          "atk": 278,
+          "def": 317,
+          "agi": 56,
+          "hp": 1325,
+          "combatPower": 982.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -7676,7 +7687,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "이너니",
+          "nickname": "패왕",
           "level": 140,
           "atk": 284,
           "def": 298,
@@ -8351,17 +8362,6 @@
           "hp": 1609,
           "combatPower": 1231.25,
           "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "훔.",
-          "level": 148,
-          "atk": 333,
-          "def": 163,
-          "agi": 322,
-          "hp": 1585,
-          "combatPower": 1214.25,
-          "combatPowerType": "calculated"
         }
       ]
     },
@@ -8493,12 +8493,12 @@
         {
           "rank": 1,
           "nickname": "포로",
-          "level": 142,
-          "atk": 345,
-          "def": 200,
-          "agi": 246,
-          "hp": 1655,
-          "combatPower": 1204.75,
+          "level": 145,
+          "atk": 352,
+          "def": 205,
+          "agi": 251,
+          "hp": 1689,
+          "combatPower": 1230.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -8857,7 +8857,7 @@
         },
         {
           "rank": 2,
-          "nickname": "dawoon123",
+          "nickname": "레이드",
           "level": 150,
           "atk": 360,
           "def": 221,
@@ -8969,7 +8969,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "창식",
+          "nickname": "창수",
           "level": 140,
           "atk": 336,
           "def": 212,
@@ -9144,7 +9144,7 @@
         },
         {
           "rank": 2,
-          "nickname": "Blue",
+          "nickname": "잭",
           "level": 140,
           "atk": 301,
           "def": 193,
@@ -9256,7 +9256,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "김덕배씨",
+          "nickname": "김덕배",
           "level": 150,
           "atk": 334,
           "def": 213,
@@ -10033,7 +10033,7 @@
         },
         {
           "rank": 3,
-          "nickname": "씅지",
+          "nickname": "씅운",
           "level": 150,
           "atk": 357,
           "def": 196,
@@ -10116,12 +10116,12 @@
         {
           "rank": 3,
           "nickname": "Gengar",
-          "level": 147,
-          "atk": 335,
-          "def": 188,
-          "agi": 255,
-          "hp": 1540,
-          "combatPower": 1163,
+          "level": 148,
+          "atk": 337,
+          "def": 189,
+          "agi": 256,
+          "hp": 1551,
+          "combatPower": 1169.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -10268,6 +10268,17 @@
         },
         {
           "rank": 2,
+          "nickname": "징징",
+          "level": 124,
+          "atk": 179,
+          "def": 272,
+          "agi": 128,
+          "hp": 1383,
+          "combatPower": 924.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
           "nickname": "마이트게이",
           "level": 129,
           "atk": 190,
@@ -10275,17 +10286,6 @@
           "agi": 124,
           "hp": 1324,
           "combatPower": 919,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "존잘지석",
-          "level": 121,
-          "atk": 181,
-          "def": 269,
-          "agi": 122,
-          "hp": 1365,
-          "combatPower": 913.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -10656,7 +10656,7 @@
         },
         {
           "rank": 2,
-          "nickname": "喻博超",
+          "nickname": "레이드",
           "level": 140,
           "atk": 293,
           "def": 201,
@@ -10709,12 +10709,12 @@
         {
           "rank": 3,
           "nickname": "디지몬카이저",
-          "level": 146,
-          "atk": 322,
-          "def": 213,
-          "agi": 233,
-          "hp": 1530,
-          "combatPower": 1150.5,
+          "level": 147,
+          "atk": 325,
+          "def": 214,
+          "agi": 234,
+          "hp": 1540,
+          "combatPower": 1158,
           "combatPowerType": "calculated"
         }
       ]
@@ -10810,12 +10810,12 @@
         {
           "rank": 2,
           "nickname": "희래래2",
-          "level": 128,
-          "atk": 289,
-          "def": 175,
-          "agi": 221,
-          "hp": 1332,
-          "combatPower": 1018,
+          "level": 129,
+          "atk": 291,
+          "def": 177,
+          "agi": 222,
+          "hp": 1342,
+          "combatPower": 1025.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -11175,7 +11175,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "프로도",
+          "nickname": "뽀리꾼",
           "level": 150,
           "atk": 371,
           "def": 240,
@@ -11976,13 +11976,13 @@
         },
         {
           "rank": 3,
-          "nickname": "산그리메",
-          "level": 149,
-          "atk": 360,
+          "nickname": "계백",
+          "level": 150,
+          "atk": 362,
           "def": 190,
-          "agi": 259,
-          "hp": 1730,
-          "combatPower": 1241.5,
+          "agi": 261,
+          "hp": 1735,
+          "combatPower": 1246.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -12486,7 +12486,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "색욕",
+          "nickname": "Lilith",
           "level": 150,
           "atk": 370,
           "def": 173,
@@ -13627,12 +13627,12 @@
         {
           "rank": 3,
           "nickname": "명견실버",
-          "level": 135,
-          "atk": 327,
-          "def": 161,
-          "agi": 233,
-          "hp": 1430,
-          "combatPower": 1078.5,
+          "level": 137,
+          "atk": 332,
+          "def": 164,
+          "agi": 237,
+          "hp": 1451,
+          "combatPower": 1095.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -14852,12 +14852,12 @@
         {
           "rank": 2,
           "nickname": "대장군",
-          "level": 125,
-          "atk": 268,
-          "def": 290,
-          "agi": 78,
-          "hp": 1739,
-          "combatPower": 1070.75,
+          "level": 126,
+          "atk": 270,
+          "def": 292,
+          "agi": 79,
+          "hp": 1752,
+          "combatPower": 1079,
           "combatPowerType": "calculated"
         }
       ]
@@ -15265,24 +15265,24 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "짬뽕",
-          "level": 122,
-          "atk": 239,
-          "def": 278,
-          "agi": 75,
-          "hp": 1488,
-          "combatPower": 964,
+          "nickname": "쌈뽕",
+          "level": 126,
+          "atk": 237,
+          "def": 294,
+          "agi": 77,
+          "hp": 1539,
+          "combatPower": 992.75,
           "combatPowerType": "calculated"
         },
         {
           "rank": 2,
-          "nickname": "베지터",
-          "level": 122,
-          "atk": 230,
+          "nickname": "짬뽕",
+          "level": 125,
+          "atk": 245,
           "def": 285,
-          "agi": 75,
-          "hp": 1493,
-          "combatPower": 963.25,
+          "agi": 77,
+          "hp": 1523,
+          "combatPower": 987.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -15507,7 +15507,18 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "차두팔",
+          "nickname": "김무옥",
+          "level": 149,
+          "atk": 332,
+          "def": 392,
+          "agi": 107,
+          "hp": 2088,
+          "combatPower": 1353,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
+          "nickname": "양념반자르반",
           "level": 150,
           "atk": 334,
           "def": 393,
@@ -15517,7 +15528,7 @@
           "combatPowerType": "calculated"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "nickname": "무지게이",
           "level": 150,
           "atk": 333,
@@ -15525,17 +15536,6 @@
           "agi": 106,
           "hp": 2092,
           "combatPower": 1348,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "베지터",
-          "level": 150,
-          "atk": 333,
-          "def": 393,
-          "agi": 98,
-          "hp": 2089,
-          "combatPower": 1346.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -15962,6 +15962,17 @@
           "hp": 1367,
           "combatPower": 1013.75,
           "combatPowerType": "calculated"
+        },
+        {
+          "rank": 3,
+          "nickname": "시루",
+          "level": 126,
+          "atk": 264,
+          "def": 151,
+          "agi": 199,
+          "hp": 1273,
+          "combatPower": 932.25,
+          "combatPowerType": "calculated"
         }
       ]
     },
@@ -16045,12 +16056,12 @@
         {
           "rank": 2,
           "nickname": "푸힛힛",
-          "level": 148,
-          "atk": 247,
-          "def": 222,
-          "agi": 312,
-          "hp": 1449,
-          "combatPower": 1143.25,
+          "level": 149,
+          "atk": 249,
+          "def": 224,
+          "agi": 315,
+          "hp": 1458,
+          "combatPower": 1152.5,
           "combatPowerType": "calculated"
         },
         {
@@ -16830,13 +16841,13 @@
         },
         {
           "rank": 3,
-          "nickname": "북",
-          "level": 130,
-          "atk": 317,
-          "def": 158,
-          "agi": 201,
-          "hp": 1407,
-          "combatPower": 1027.75,
+          "nickname": "람썬",
+          "level": 131,
+          "atk": 318,
+          "def": 163,
+          "agi": 202,
+          "hp": 1395,
+          "combatPower": 1031.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -17855,12 +17866,12 @@
         {
           "rank": 2,
           "nickname": "유정복",
-          "level": 127,
-          "atk": 322,
-          "def": 136,
-          "agi": 235,
-          "hp": 1328,
-          "combatPower": 1025,
+          "level": 128,
+          "atk": 324,
+          "def": 137,
+          "agi": 237,
+          "hp": 1338,
+          "combatPower": 1032.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -17936,13 +17947,13 @@
         },
         {
           "rank": 3,
-          "nickname": "씹게이",
-          "level": 124,
-          "atk": 269,
-          "def": 159,
-          "agi": 222,
-          "hp": 1301,
-          "combatPower": 975.25,
+          "nickname": "쌉게이",
+          "level": 126,
+          "atk": 273,
+          "def": 161,
+          "agi": 226,
+          "hp": 1322,
+          "combatPower": 990.5,
           "combatPowerType": "calculated"
         }
       ]
@@ -18649,12 +18660,12 @@
         {
           "rank": 3,
           "nickname": "크리스",
-          "level": 142,
-          "atk": 341,
-          "def": 185,
-          "agi": 245,
-          "hp": 1589,
-          "combatPower": 1168.25,
+          "level": 144,
+          "atk": 345,
+          "def": 188,
+          "agi": 249,
+          "hp": 1611,
+          "combatPower": 1184.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -20689,7 +20700,7 @@
         },
         {
           "rank": 3,
-          "nickname": "김덕배",
+          "nickname": "Cinderella",
           "level": 140,
           "atk": 318,
           "def": 256,
@@ -21238,7 +21249,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "이순신",
+          "nickname": "작은뜀박질",
           "level": 150,
           "atk": 353,
           "def": 235,
@@ -22028,6 +22039,17 @@
       "rankings": [
         {
           "rank": 1,
+          "nickname": "Omegamon",
+          "level": 140,
+          "atk": 252,
+          "def": 287,
+          "agi": 130,
+          "hp": 1459,
+          "combatPower": 1033.75,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
           "nickname": "연재아빠빠",
           "level": 140,
           "atk": 252,
@@ -22038,7 +22060,7 @@
           "combatPowerType": "calculated"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "nickname": "행복이",
           "level": 140,
           "atk": 252,
@@ -22046,17 +22068,6 @@
           "agi": 128,
           "hp": 1464,
           "combatPower": 1032,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "누",
-          "level": 140,
-          "atk": 250,
-          "def": 286,
-          "agi": 130,
-          "hp": 1459,
-          "combatPower": 1030.75,
           "combatPowerType": "calculated"
         }
       ]
@@ -22233,13 +22244,13 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "Cinderella",
-          "level": 122,
-          "atk": 280,
-          "def": 210,
-          "agi": 170,
-          "hp": 1347,
-          "combatPower": 996.75,
+          "nickname": "헥터",
+          "level": 124,
+          "atk": 285,
+          "def": 214,
+          "agi": 173,
+          "hp": 1368,
+          "combatPower": 1014,
           "combatPowerType": "calculated"
         }
       ]
@@ -22744,7 +22755,7 @@
         },
         {
           "rank": 2,
-          "nickname": "불사",
+          "nickname": "마아란",
           "level": 150,
           "atk": 302,
           "def": 170,
@@ -22945,7 +22956,7 @@
         },
         {
           "rank": 3,
-          "nickname": "팡야",
+          "nickname": "번게이",
           "level": 140,
           "atk": 315,
           "def": 166,
@@ -24088,7 +24099,7 @@
         },
         {
           "rank": 2,
-          "nickname": "치토스",
+          "nickname": "베드게이",
           "level": 140,
           "atk": 320,
           "def": 183,
@@ -24807,6 +24818,17 @@
       "rankings": [
         {
           "rank": 1,
+          "nickname": "꼬숑",
+          "level": 150,
+          "atk": 364,
+          "def": 230,
+          "agi": 223,
+          "hp": 1653,
+          "combatPower": 1230.25,
+          "combatPowerType": "calculated"
+        },
+        {
+          "rank": 2,
           "nickname": "Shiba",
           "level": 150,
           "atk": 362,
@@ -24817,7 +24839,7 @@
           "combatPowerType": "calculated"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "nickname": "콜게이",
           "level": 149,
           "atk": 363,
@@ -24825,17 +24847,6 @@
           "agi": 221,
           "hp": 1650,
           "combatPower": 1225.5,
-          "combatPowerType": "calculated"
-        },
-        {
-          "rank": 3,
-          "nickname": "꼬숑",
-          "level": 149,
-          "atk": 361,
-          "def": 228,
-          "agi": 221,
-          "hp": 1641,
-          "combatPower": 1220.25,
           "combatPowerType": "calculated"
         }
       ]
@@ -25083,7 +25094,7 @@
         },
         {
           "rank": 2,
-          "nickname": "은하전설위드",
+          "nickname": "명견실버",
           "level": 150,
           "atk": 388,
           "def": 200,
@@ -25125,12 +25136,12 @@
         {
           "rank": 2,
           "nickname": "히나",
-          "level": 143,
-          "atk": 337,
-          "def": 198,
-          "agi": 212,
-          "hp": 1577,
-          "combatPower": 1141.25,
+          "level": 144,
+          "atk": 339,
+          "def": 200,
+          "agi": 213,
+          "hp": 1588,
+          "combatPower": 1149,
           "combatPowerType": "calculated"
         },
         {
@@ -25703,12 +25714,12 @@
         {
           "rank": 2,
           "nickname": "헉스",
-          "level": 133,
-          "atk": 289,
-          "def": 172,
-          "agi": 231,
-          "hp": 1488,
-          "combatPower": 1064,
+          "level": 134,
+          "atk": 291,
+          "def": 173,
+          "agi": 233,
+          "hp": 1499,
+          "combatPower": 1071.75,
           "combatPowerType": "calculated"
         },
         {
@@ -25855,7 +25866,7 @@
       "rankings": [
         {
           "rank": 1,
-          "nickname": "대퇴이두근",
+          "nickname": "레이엘",
           "level": 150,
           "atk": 343,
           "def": 401,
@@ -25877,7 +25888,7 @@
         },
         {
           "rank": 3,
-          "nickname": "씹게이",
+          "nickname": "쌉게이",
           "level": 150,
           "atk": 341,
           "def": 401,
