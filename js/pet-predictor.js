@@ -49,9 +49,20 @@
             const input = document.getElementById("prediction-initial-" + key);
             input.value = selectedPet?.init?.[key] ?? "";
         }
-        initialPreview.textContent = selectedPet
-            ? "도감 초기치 · " + Object.entries(statLabels).map(([key, label]) => label + " " + (selectedPet.init?.[key] ?? "—")).join(" / ")
-            : "페트를 선택하면 도감 초기치를 불러옵니다.";
+        updateInitialPreview();
+    }
+
+    function updateInitialPreview() {
+        if (!selectedPet) {
+            initialPreview.textContent = "페트를 선택하면 도감 초기치를 불러옵니다.";
+            return;
+        }
+        const values = readStats("prediction-initial-");
+        const custom = Object.keys(statLabels).some(key => values[key] !== selectedPet.init?.[key]);
+        const text = Object.entries(statLabels).map(([key, label]) =>
+            label + " " + (Number.isFinite(values[key]) ? values[key] : "—")
+        ).join(" / ");
+        initialPreview.textContent = (custom ? "직접 입력 초기치 · " : "도감 초기치 · ") + text;
     }
 
     function choosePet() {
@@ -78,7 +89,7 @@
 
     function initialize() {
         showDataUpdatedAt("predictionUpdatedAt", petRankingData?.summary?.generatedAt);
-        if (!petData.length) {
+        if (!catalogReady || !petData.length) {
             submit.disabled = true;
             status.textContent = "페트 데이터를 불러오는 중입니다. 잠시 후 다시 확인해 주세요.";
             retry.hidden = false;
@@ -186,6 +197,7 @@
     createStatInputs("predictionBonusInputs", "prediction-bonus-", 0);
     search.addEventListener("input", filterPets);
     select.addEventListener("change", choosePet);
+    document.getElementById("predictionInitialInputs").addEventListener("input", updateInitialPreview);
     document.getElementById("predictionRestoreInitial").addEventListener("click", restoreInitial);
     document.getElementById("predictionClear").addEventListener("click", () => {
         form.reset();

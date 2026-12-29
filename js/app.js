@@ -1,6 +1,7 @@
     let currentTab = 'pet';
 
     let petData = [];
+    let catalogReady = false;
     let itemData = [];
     let petRankingData = {
         summary: null,
@@ -110,6 +111,7 @@ try {
                     검색 조건을 입력해보세요.
                 </div>
             `;
+            catalogReady = true;
             document.dispatchEvent(new Event('catalog:ready'));
         } catch (error) {
             showDataUpdatedAt("petUpdatedAt", null);
