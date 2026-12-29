@@ -11,6 +11,7 @@
     const number = new Intl.NumberFormat("ko-KR", { maximumFractionDigits: 2 });
     let selectedPet = null;
     let initialized = false;
+    let pendingPhotoInitial = null;
 
     function element(tag, className, text) {
         const node = document.createElement(tag);
@@ -70,6 +71,11 @@
         if (nextPet === selectedPet) return;
         selectedPet = nextPet;
         restoreInitial();
+        if (selectedPet && pendingPhotoInitial && (!pendingPhotoInitial.name || normalize(selectedPet.name) === pendingPhotoInitial.name)) {
+            for (const key of Object.keys(statLabels)) document.getElementById("prediction-initial-" + key).value = pendingPhotoInitial.values[key];
+            pendingPhotoInitial = null;
+            updateInitialPreview();
+        }
         resetResult();
     }
 
@@ -195,11 +201,187 @@
     createStatInputs("predictionCurrentInputs", "prediction-stat-");
     createStatInputs("predictionInitialInputs", "prediction-initial-");
     createStatInputs("predictionBonusInputs", "prediction-bonus-", 0);
+    createStatInputs("predictionPhotoStats", "prediction-photo-stat-");
+    createStatInputs("predictionPhotoInitialStats", "prediction-photo-initial-");
+    for (const input of document.querySelectorAll("#predictionPhotoReview input")) input.required = false;
+
+    const photoFile = document.getElementById("predictionPhotoFile");
+    const photoCanvas = document.getElementById("predictionPhotoCanvas");
+    const photoStatus = document.getElementById("predictionPhotoStatus");
+    const photoReview = document.getElementById("predictionPhotoReview");
+    const photoRead = document.getElementById("predictionPhotoRead");
+    const photoCancel = document.getElementById("predictionPhotoCancel");
+    let photoImage = null, photoRegion = null, photoStart = null, photoController = null, photoGeneration = 0;
+
+    function paintPhoto() {
+        if (!photoImage) return;
+        photoCanvas.width = photoImage.width;
+        photoCanvas.height = photoImage.height;
+        const context = photoCanvas.getContext("2d");
+        context.drawImage(photoImage, 0, 0);
+        if (photoRegion) {
+            context.fillStyle = "rgba(20, 45, 32, .35)";
+            context.fillRect(0, 0, photoCanvas.width, photoCanvas.height);
+            const { x, y, w, h } = photoRegion;
+            context.drawImage(photoImage, x, y, w, h, x, y, w, h);
+            context.strokeStyle = "#73edb5";
+            context.lineWidth = Math.max(2, photoCanvas.width / 200);
+            context.strokeRect(x, y, w, h);
+        }
+    }
+
+    function photoPoint(event) {
+        const bounds = photoCanvas.getBoundingClientRect();
+        return { x: Math.max(0, Math.min(photoCanvas.width, (event.clientX - bounds.left) / bounds.width * photoCanvas.width)),
+            y: Math.max(0, Math.min(photoCanvas.height, (event.clientY - bounds.top) / bounds.height * photoCanvas.height)) };
+    }
+    photoCanvas.addEventListener("pointerdown", event => {
+        if (photoController || !photoImage) return;
+        photoStart = photoPoint(event);
+        photoCanvas.setPointerCapture(event.pointerId);
+    });
+    photoCanvas.addEventListener("pointermove", event => {
+        if (!photoStart) return;
+        const end = photoPoint(event);
+        photoRegion = { x: Math.min(photoStart.x, end.x), y: Math.min(photoStart.y, end.y),
+            w: Math.abs(end.x - photoStart.x), h: Math.abs(end.y - photoStart.y) };
+        paintPhoto();
+    });
+    function finishRegion() {
+        if (!photoStart) return;
+        photoStart = null;
+        if (!photoRegion || photoRegion.w < 40 || photoRegion.h < 40) photoRegion = null;
+        paintPhoto();
+        photoStatus.textContent = photoRegion ? "선택한 영역을 읽으려면 사진 읽기를 누르세요." : "전체 사진을 읽습니다.";
+    }
+    photoCanvas.addEventListener("pointerup", finishRegion);
+    photoCanvas.addEventListener("pointercancel", finishRegion);
+    document.getElementById("predictionPhotoWhole").addEventListener("click", () => { photoRegion = null; paintPhoto(); });
+
+    function setPhotoBusy(busy) {
+        photoRead.disabled = busy;
+        photoCancel.hidden = !busy;
+        document.getElementById("predictionPhotoWhole").disabled = busy;
+        document.getElementById("predictionPhotoPreview").setAttribute("aria-busy", String(busy));
+    }
+    function showPhotoReview(data) {
+        const matchedName = catalogReady ? PetPhotoReader.matchName(data.name, petData) : null;
+        document.getElementById("predictionPhotoName").value = matchedName || "";
+        document.getElementById("predictionPhotoLevel").value = data.level ?? "";
+        for (const key of Object.keys(statLabels)) {
+            document.getElementById("prediction-photo-stat-" + key).value = data.stats[key] ?? "";
+            document.getElementById("prediction-photo-initial-" + key).value = data.initial?.[key] ?? "";
+        }
+        document.getElementById("predictionPhotoInitialReview").hidden = !data.initial;
+        document.getElementById("predictionPhotoUseInitial").checked = !!data.initial;
+        document.getElementById("predictionPhotoInitialNote").textContent = data.tableKind === "initial"
+            ? "아래 표에서 Lv.1 초기치를 읽었습니다. 함께 적용할 수 있습니다."
+            : data.tableKind === "current" ? "아래 표도 현재 능력치입니다. Lv.1 초기치는 도감 값을 사용합니다."
+            : "Lv.1 초기치는 도감 값을 사용합니다. 알고 있는 실제 초기치는 아래에서 조정할 수 있습니다.";
+        const warnings = [...data.warnings];
+        if (!matchedName) warnings.unshift("사진의 이름으로 페트를 확인할 수 없어 이름은 비워 뒀습니다. 실제 페트 이름을 직접 입력하거나 아래에서 선택해 주세요.");
+        document.getElementById("predictionPhotoWarnings").textContent = warnings.join("\n")
+            .replace(/\bhp\b/g, "내구").replace(/\batk\b/g, "공격").replace(/\bdef\b/g, "방어").replace(/\bagi\b/g, "순발");
+        photoReview.hidden = false;
+    }
+    async function readPhoto() {
+        if (!photoImage || photoController) return;
+        const generation = ++photoGeneration;
+        const controller = new AbortController();
+        photoController = controller;
+        setPhotoBusy(true);
+        photoReview.hidden = true;
+        let image = photoImage;
+        if (photoRegion) {
+            image = document.createElement("canvas");
+            image.width = Math.round(photoRegion.w); image.height = Math.round(photoRegion.h);
+            image.getContext("2d").drawImage(photoImage, photoRegion.x, photoRegion.y, photoRegion.w, photoRegion.h, 0, 0, image.width, image.height);
+        }
+        try {
+            const data = await PetPhotoReader.read(image, text => {
+                if (generation === photoGeneration) photoStatus.textContent = text;
+            }, controller.signal);
+            if (generation !== photoGeneration || controller.signal.aborted) return;
+            showPhotoReview(data);
+            photoStatus.textContent = "읽기가 끝났습니다. 인식 결과를 확인·수정한 뒤 입력해 주세요.";
+        } catch (error) {
+            if (generation === photoGeneration) photoStatus.textContent = controller.signal.aborted ? "사진 읽기를 취소했습니다." : error.message;
+        } finally {
+            if (generation === photoGeneration) { photoController = null; setPhotoBusy(false); }
+        }
+    }
+    photoRead.addEventListener("click", readPhoto);
+    photoCancel.addEventListener("click", () => {
+        photoController?.abort(); photoController = null; photoGeneration++;
+        setPhotoBusy(false);
+        photoStatus.textContent = "사진 읽기를 취소했습니다.";
+    });
+    photoFile.addEventListener("change", async () => {
+        photoController?.abort();
+        photoController = null;
+        const generation = ++photoGeneration;
+        setPhotoBusy(false);
+        photoReview.hidden = true;
+        photoImage = null; photoRegion = null; photoStart = null; pendingPhotoInitial = null;
+        document.getElementById("predictionPhotoPreview").hidden = true;
+        const file = photoFile.files[0];
+        if (!file) return;
+        photoStatus.textContent = "사진을 여는 중입니다.";
+        try {
+            const image = await PetPhotoReader.decode(file);
+            if (generation !== photoGeneration) return;
+            photoImage = image;
+            paintPhoto();
+            document.getElementById("predictionPhotoPreview").hidden = false;
+            await readPhoto();
+        } catch (error) {
+            if (generation === photoGeneration) photoStatus.textContent = error.message || "사진을 열지 못했습니다. PNG 또는 JPG 사진으로 다시 시도해 주세요.";
+        }
+    });
+    document.getElementById("predictionPhotoApply").addEventListener("click", () => {
+        if (!catalogReady) { photoStatus.textContent = "페트 데이터를 불러온 뒤 다시 입력해 주세요."; return; }
+        const name = document.getElementById("predictionPhotoName").value.trim();
+        const exact = petData.map((pet, index) => ({ pet, index })).filter(({ pet }) => normalize(pet.name) === normalize(name));
+        // Clear the previous species explicitly; never retain a stale selection from another photo.
+        selectedPet = null;
+        pendingPhotoInitial = null;
+        restoreInitial();
+        select.value = "";
+        search.value = name;
+        filterPets();
+        if (exact.length === 1) { select.value = String(exact[0].index); choosePet(); }
+        else if (exact.length !== 1) { select.value = ""; choosePet(); }
+        document.getElementById("predictionLevel").value = document.getElementById("predictionPhotoLevel").value;
+        for (const key of Object.keys(statLabels)) {
+            document.getElementById("prediction-stat-" + key).value = document.getElementById("prediction-photo-stat-" + key).value;
+            // A different screenshot must not inherit bonus corrections for the previous pet.
+            document.getElementById("prediction-bonus-" + key).value = "0";
+        }
+        const useInitial = !document.getElementById("predictionPhotoInitialReview").hidden
+            && document.getElementById("predictionPhotoUseInitial").checked;
+        if (useInitial && selectedPet) {
+            for (const key of Object.keys(statLabels)) document.getElementById("prediction-initial-" + key).value = document.getElementById("prediction-photo-initial-" + key).value;
+        } else if (useInitial) {
+            pendingPhotoInitial = { name: normalize(name), values: readStats("prediction-photo-initial-") };
+        }
+        updateInitialPreview();
+        resetResult();
+        photoStatus.textContent = selectedPet ? "입력했습니다. 능력치와 초기치를 확인한 뒤 예상 전투력 비교를 누르세요."
+            : "능력치를 입력했습니다. 이름·변종·입수처가 맞는 비교할 페트를 직접 선택해 주세요. 선택 후 사진의 초기치도 확인해 주세요.";
+        photoReview.hidden = true;
+        if (!selectedPet) select.focus();
+    });
     search.addEventListener("input", filterPets);
     select.addEventListener("change", choosePet);
     document.getElementById("predictionInitialInputs").addEventListener("input", updateInitialPreview);
     document.getElementById("predictionRestoreInitial").addEventListener("click", restoreInitial);
     document.getElementById("predictionClear").addEventListener("click", () => {
+        photoController?.abort(); photoController = null; photoGeneration++;
+        photoImage = null; photoRegion = null; photoStart = null; pendingPhotoInitial = null;
+        setPhotoBusy(false);
+        photoReview.hidden = true;
+        photoStatus.textContent = "";
+        document.getElementById("predictionPhotoPreview").hidden = true;
         form.reset();
         selectedPet = null;
         restoreInitial();
