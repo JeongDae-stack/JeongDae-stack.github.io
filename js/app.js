@@ -812,6 +812,17 @@ try {
                 p.grade ? `등급: ${p.grade}` : ''
             ].filter(Boolean).join(' · ');
 
+            const level150Cells = [
+                ['atk', '공'], ['def', '방'], ['agi', '순'], ['hp', '체']
+            ].map(([key, label]) => {
+                const initial = p.init?.[key];
+                const growth = p.stats?.[key];
+                const value = Number.isFinite(initial) && Number.isFinite(growth)
+                    ? calcSValue(initial, growth, 150)
+                    : '-';
+                return `<div class="stat-val"><span class="stat-label">${label}</span><span class="stat-num">${escapeHtml(value)}</span></div>`;
+            }).join('');
+
             area.innerHTML += `
                 <div class="card" style="border-left: 3px solid var(--primary)">
                     <div class="total-badge">${escapeHtml(p.total ?? '-')}</div>
@@ -854,6 +865,12 @@ try {
                             <div class="stat-val"><span class="stat-label">순</span><span class="stat-num" style="color:var(--warm)">${escapeHtml(p.init?.agi ?? '-')}</span></div>
                             <div class="stat-val"><span class="stat-label">체</span><span class="stat-num" style="color:var(--warm)">${escapeHtml(p.init?.hp ?? '-')}</span></div>
                         </div>
+
+                        <div class="stat-row-label">Lv.150 S 기준 · 예상</div>
+                        <div class="stat-grid" role="group" aria-label="150레벨 S 기준 예상 능력치">
+                            ${level150Cells}
+                        </div>
+                        <div class="prediction-hint">도감 초기치 + 성장률 × 149, 소수점 버림</div>
                     </div>
 
                     <div class="pet-card-actions">
