@@ -110,6 +110,7 @@ try {
                     검색 조건을 입력해보세요.
                 </div>
             `;
+            document.dispatchEvent(new Event('catalog:ready'));
         } catch (error) {
             showDataUpdatedAt("petUpdatedAt", null);
             showDataUpdatedAt("rankUpdatedAt", null);
@@ -187,6 +188,9 @@ try {
         document.getElementById('noticesPanel').hidden = tab !== 'notices';
         document.getElementById('noticesBtn').className = tab === 'notices' ? 'nav-btn active-pet' : 'nav-btn';
         if (tab === 'notices') document.dispatchEvent(new Event('notices:open'));
+        document.getElementById('predictionPanel').hidden = tab !== 'prediction';
+        document.getElementById('predictionBtn').className = tab === 'prediction' ? 'nav-btn active-pet' : 'nav-btn';
+        if (tab === 'prediction') document.dispatchEvent(new Event('prediction:open'));
 
         document.getElementById('petSearchPanel').style.display = tab === 'pet' ? 'block' : 'none';
         document.getElementById('itemSearchPanel').style.display = tab === 'item' ? 'block' : 'none';
@@ -212,8 +216,8 @@ try {
     }
 
     function resetSearch() {
-        document.querySelectorAll('input:not(#commentsPanel input, #tipsPanel input)').forEach(input => input.value = "");
-        document.querySelectorAll('select').forEach(select => select.value = "");
+        document.querySelectorAll('input:not(#commentsPanel input, #tipsPanel input, #predictionPanel input)').forEach(input => input.value = "");
+        document.querySelectorAll('select:not(#predictionPanel select)').forEach(select => select.value = "");
 
         const rankLimit = document.getElementById('rankLimit');
         if (rankLimit) {
@@ -446,12 +450,7 @@ try {
     }
 
     function calcCombatPowerFromStats(stats) {
-        const atk = Number(stats.atk || 0);
-        const def = Number(stats.def || 0);
-        const agi = Number(stats.agi || 0);
-        const hp = Number(stats.hp || 0);
-
-        return Math.round((atk + def + agi + (hp / 4)) * 100) / 100;
+        return PetPrediction.combatPower(stats);
     }
 
     function calcSComparison(basePet, row) {

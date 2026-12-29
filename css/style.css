@@ -830,3 +830,218 @@ input[type="file"]::file-selector-button { margin-right: 12px; padding: 6px 10px
     .mobile-rank-stat .value-diff { font-size: 10px; }
     .mobile-rank-sbase { font-size: 8px; }
 }
+
+#predictionPanel {
+    padding: 28px 30px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--card-bg);
+}
+
+.prediction-workspace {
+    display: grid;
+    grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+}
+
+#predictionForm, #predictionResult {
+    min-width: 0;
+}
+
+#predictionForm > .search-group {
+    margin-bottom: 16px;
+}
+
+.prediction-fieldset {
+    min-width: 0;
+    margin: 20px 0;
+    padding: 0;
+    border: 0;
+}
+
+.prediction-fieldset legend {
+    margin-bottom: 10px;
+    padding: 0;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.prediction-input-grid, .prediction-rates {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.prediction-input-grid label {
+    display: grid;
+    gap: 6px;
+    color: var(--text-sub);
+    font-size: 12px;
+}
+
+.prediction-input-grid input {
+    padding-inline: 8px;
+}
+
+.prediction-options {
+    padding-block: 15px;
+    border-top: 1px solid var(--border);
+}
+
+.prediction-options summary, .prediction-formula summary {
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.prediction-options .prediction-input-grid {
+    margin: 12px 0;
+}
+
+.prediction-options button {
+    min-height: 32px;
+    font-size: 12px;
+}
+
+.prediction-hint, #predictionStatus {
+    color: var(--text-sub);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.prediction-empty {
+    margin: 0;
+    padding: 30px 24px;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    color: var(--text-sub);
+    line-height: 1.9;
+}
+
+.prediction-result-heading h3 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: -.5px;
+}
+
+.prediction-result-heading p {
+    margin-block: 5px 18px;
+}
+
+.prediction-metrics, .prediction-comparison-values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.prediction-metric {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 9px;
+    background: var(--surface-soft);
+    font-variant-numeric: tabular-nums;
+}
+
+.prediction-metric span {
+    color: var(--text-sub);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.prediction-metric strong {
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.prediction-rates {
+    margin-top: 10px;
+}
+
+.prediction-rates .prediction-metric {
+    padding: 11px 8px;
+    background: transparent;
+    border: 1px solid var(--border);
+}
+
+.prediction-rates strong {
+    color: var(--text-main);
+    font-size: 16px;
+}
+
+.prediction-comparisons h3 {
+    margin: 24px 0 12px;
+    font-size: 16px;
+}
+
+.prediction-comparison {
+    margin-top: 12px;
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.prediction-comparison h4 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.prediction-comparison .prediction-hint {
+    margin-block: 7px 12px;
+}
+
+.prediction-comparison-values .prediction-metric {
+    padding: 10px;
+}
+
+.prediction-comparison-values strong {
+    font-size: 18px;
+}
+
+.prediction-verdict {
+    margin: 13px 0 0;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.prediction-verdict.plus { color: var(--plus); }
+.prediction-verdict.minus { color: var(--minus); }
+.prediction-verdict.zero { color: var(--zero); }
+
+.prediction-formula {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.prediction-formula p {
+    max-width: 850px;
+    color: var(--text-sub);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+@media (max-width: 960px) {
+    .prediction-workspace { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+
+@media (max-width: 768px) {
+    .nav-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    #predictionPanel { padding: 22px 18px; margin-bottom: 18px; border-radius: 12px; }
+}
+
+@media (max-width: 420px) {
+    .prediction-metrics, .prediction-comparison-values { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .prediction-metrics > :last-child, .prediction-comparison-values > :last-child { grid-column: 1 / -1; }
+    .prediction-comparison { padding: 13px; }
+    .prediction-rates { gap: 5px; }
+    .prediction-rates .prediction-metric { padding: 10px 5px; }
+    .prediction-rates strong { font-size: 14px; }
+}

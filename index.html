@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>스톤에이지 통합 도감</title>
-    <link rel="stylesheet" href="./css/style.css?v=20261210-notices">
+    <link rel="stylesheet" href="./css/style.css?v=predictor-v1">
 </head>
 
 <body>
@@ -27,6 +27,7 @@
         <button id="petBtn" class="nav-btn active-pet" onclick="switchTab('pet')">페트 검색</button>
         <button id="itemBtn" class="nav-btn" onclick="switchTab('item')">아이템 검색</button>
         <button id="rankBtn" class="nav-btn" onclick="switchTab('rank')">펫 랭킹</button>
+        <button id="predictionBtn" class="nav-btn" onclick="switchTab('prediction')">랭킹 예측</button>
         <button id="radontaBtn" class="nav-btn" onclick="switchTab('radonta')">라돈타 공략</button>
         <button id="ridingBtn" class="nav-btn" onclick="switchTab('riding')">탑승펫 안내</button>
         <button id="commentsBtn" class="nav-btn" onclick="switchTab('comments')">댓글</button>
@@ -293,11 +294,64 @@
         <button id="noticeRetry" type="button" hidden>다시 불러오기</button>
         <div id="noticeList"></div>
     </section>
+    <section id="predictionPanel" hidden>
+        <h2 class="panel-title">내 펫 랭킹 예측</h2>
+        <p class="rank-update">비교 기록 갱신 <time id="predictionUpdatedAt">확인 중</time></p>
+        <div class="prediction-workspace">
+            <form id="predictionForm" novalidate>
+                <div class="search-group">
+                    <label for="predictionPetSearch">페트 이름 검색</label>
+                    <input id="predictionPetSearch" type="search" placeholder="예: 백호, 지고래환" autocomplete="off">
+                </div>
+                <div class="search-group">
+                    <label for="predictionPet">비교할 페트</label>
+                    <select id="predictionPet" required><option value="">페트 선택</option></select>
+                </div>
+                <div class="search-group">
+                    <label for="predictionLevel">현재 레벨</label>
+                    <input id="predictionLevel" type="number" min="2" max="150" step="1" placeholder="2~150" required>
+                </div>
+                <fieldset class="prediction-fieldset">
+                    <legend>현재 능력치</legend>
+                    <div class="prediction-input-grid" id="predictionCurrentInputs"></div>
+                </fieldset>
+                <p id="predictionInitialPreview" class="prediction-hint">페트를 선택하면 도감 초기치를 불러옵니다.</p>
+                <details class="prediction-options">
+                    <summary>Lv.1 초기치 조정</summary>
+                    <div class="prediction-input-grid" id="predictionInitialInputs"></div>
+                    <p class="prediction-hint">실제 개체의 초기치를 알고 있다면 수정해 주세요.</p>
+                    <button id="predictionRestoreInitial" type="button">도감 초기치 복원</button>
+                </details>
+                <details class="prediction-options">
+                    <summary>포함된 추가 능력치 보정</summary>
+                    <p class="prediction-hint">입력한 현재 능력치에 포함된 추가 수치만 입력하면 성장률 계산에서 차감합니다.</p>
+                    <div class="prediction-input-grid" id="predictionBonusInputs"></div>
+                </details>
+                <div class="search-actions">
+                    <button id="predictionClear" type="button" class="btn-reset">초기화</button>
+                    <button id="predictionSubmit" type="submit" class="btn-search">예상 전투력 비교</button>
+                </div>
+                <p id="predictionStatus" role="status"></p>
+                <button id="predictionRetry" type="button" hidden>데이터 다시 확인</button>
+            </form>
+            <div id="predictionResult" aria-live="polite">
+                <p class="prediction-empty">페트와 현재 능력치를 입력하면 공개 1~3위 기록과 비교합니다.</p>
+            </div>
+        </div>
+        <details class="prediction-formula">
+            <summary>계산 기준과 해석</summary>
+            <p>평균 성장률은 (추가 수치를 뺀 현재 능력치 − 초기치) ÷ (현재 레벨 − 1)로 계산합니다. 공·방·순 성장률의 합에 내구 성장률은 포함하지 않습니다.</p>
+            <p>현재까지의 평균 성장률이 유지된다고 가정해 원본 기록과 같은 레벨로 환산합니다. 예상 능력치는 소수점을 버리고, 전투력은 공 + 방 + 순 + 내구 ÷ 4로 계산합니다.</p>
+            <p>도감 초기치가 실제 개체와 다르거나 성장에 편차가 있으면 결과가 달라집니다. 원본 기록의 보너스 내역은 제공되지 않으며 공개된 능력치로 비교합니다.</p>
+        </details>
+    </section>
     <div id="resultArea"></div>
 </div>
 
-<script src="./js/app.js?v=20261210-notices" defer></script>
+<script src="./js/pet-predictor-math.js?v=predictor-v1" defer></script>
+<script src="./js/app.js?v=predictor-v1" defer></script>
 <script src="./js/comments.js" defer></script>
 <script src="./js/notices.js?v=20261210-notices" defer></script>
+<script src="./js/pet-predictor.js?v=predictor-v1" defer></script>
 </body>
 </html>
